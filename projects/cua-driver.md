@@ -27,7 +27,11 @@
 
 ## 本地部署与访问信息
 
-- **当前状态**：已完成源码架构、Windows 能力边界与协议许可深度分析（暂未下载安装至本地 `C:\EXE`）。
+- **当前状态**：已下载 `v0.73.1` Windows x64 二进制包、校验 SHA-256 并部署；`cua-driver doctor` 全部 `[ok]`（仅一条 `warn`：当前无前台窗口，属正常提示）。`cua-driver call list_apps` 实测在本机挂起无返回，已手动终止，尚未验证实际操控能力。
+- **安装包保存路径**：`C:\Users\ZHOU\Downloads\cua-driver-rs-0.73.1-windows-x86_64-binary.zip`（SHA-256：`7A8CE0F05B86F4AF8D5E13DAA266ACD7DA3F7A926C88541187FE8937E1428AD9`）及 `cua-driver-rs-v0.73.1-checksums.txt`
+- **本地部署路径**：`C:\EXE\cua-driver\cua-driver.exe`（同目录含 `cua-driver-uia.exe`、`cua_driver_sdk.dll` 等）
+- **桌面快捷方式**：`C:\Users\ZHOU\Desktop\Cua Driver.lnk`（指向部署目录；CLI 工具无图形界面）
+- **未加入 PATH**：需用完整路径调用，或自行加入 PATH。
 - **Windows 官方安装与预编译包（`v0.73.1`）**：
   - 一键安装命令：`irm https://cua.ai/driver/install.ps1 | iex`
   - Windows x64 独立二进制包：`https://github.com/trycua/cua/releases/download/cua-driver-rs-v0.73.1/cua-driver-rs-0.73.1-windows-x86_64-binary.zip`
@@ -35,6 +39,8 @@
 - **常用诊断与启动命令**：`cua-driver --version`、`cua-driver doctor`、`cua-driver mcp`
 
 ## 避坑与注意事项
+
+0. **默认开启遥测**：首次运行即提示 “sends content-free product telemetry by default”，`doctor` 显示 `telemetry: enabled via default`。如介意可执行 `cua-driver telemetry disable`（本机暂未改动）。
 
 1. **Windows 后台交付并非“万能静默”**：根据官方 `WINDOWS.md` 边界说明，像 LibreOffice VCL 等依赖 `GetKeyState` 的应用会丢弃后台 `WM_CHAR`/组合键并触发 `background_unavailable`；`Ctrl+Tab` / `Ctrl+1..9` 等全局快捷键无法按 PID 隔离；部分延迟发布的 AccessKit 控件或 `PostMessage` 文本输入会返回 `effect: "unverifiable"`（立即盲目重试易造成重复输入，必须先重新采样），遇到需要提权/前台交互的窗口需升级为 `delivery_mode: "foreground"` 或直接生成文档后用 `launch_app` 打开。
 2. **混合开源许可与 AGPL 传染风险**：虽然 `cua-driver` 本体与 SDK 是 MIT 协议，但同仓的 `Cua Spaces` / `cua-driver-bench` 为 **FSL-1.1-MIT**；尤其是可选视觉识别扩展 **`cua-perception`** 绑定了 **AGPL-3.0-only** 的 OmniParser 检测器，若向第三方分发或网络提供服务会触发 AGPL 源码公开义务，商业/敏感环境切勿随手安装该扩展。
