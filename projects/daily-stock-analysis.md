@@ -19,11 +19,8 @@
 
 ## 本地状态与部署提示
 
-- **安装包保存路径**：`C:\Users\ZHOU\Downloads\daily-stock-analysis-windows-noinstall-v3.35.0.zip`
-- **本地部署目录**：`C:\EXE\daily_stock_analysis`（Windows 免安装便携版）
-- **主程序入口**：`C:\EXE\daily_stock_analysis\Daily Stock Analysis.exe`
-- **内置后端引擎**：`C:\EXE\daily_stock_analysis\resources\backend\stock_analysis\stock_analysis.exe`
-- **桌面快捷方式**：`C:\Users\ZHOU\Desktop\Daily Stock Analysis.lnk`
+- **桌面便携版**：`C:\EXE\daily_stock_analysis\Daily Stock Analysis.exe`（安装包位于 `C:\Users\ZHOU\Downloads\daily-stock-analysis-windows-noinstall-v3.35.0.zip`，快捷方式 `C:\Users\ZHOU\Desktop\Daily Stock Analysis.lnk`）
+- **Antigravity MCP 源码与看板集成**：`C:\EXE\dsa`（配套插件 `C:\Users\ZHOU\.gemini\config\plugins\stock-dashboard`，支持免外部大模型 API 直连分析 + 侧边栏交互看板 + 定时任务 `StockDashboardAutoRefresh`）
 - **金融工具专库**：已同步收录至专属金融工具仓库 [heyzcx/awesome-finance-tools](https://github.com/heyzcx/awesome-finance-tools)
 - **避坑提醒**：
   - 免费行情源（AkShare / Baostock / YFinance）受上游限流与接口变动影响，长期稳定批量分析建议配置 `TUSHARE_TOKEN`、`TICKPLUS_API_KEY` 或港美股 `Longbridge` 等 Token 型数据源。
