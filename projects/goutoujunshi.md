@@ -27,7 +27,10 @@
 
 ## 周边生态与本地状态
 
-- **当前状态**：源码与架构深度调研归档（纯 Skill 文本与 Python 标准库脚本形态，暂未在本地安装）
+- **安装包保存路径**：`C:\Users\ZHOU\Downloads\goutoujunshi-main.zip`
+- **本地部署目录**：`C:\EXE\goutoujunshi`（并同步注册至 `C:\Users\ZHOU\.agents\skills\goutoujunshi` 与 `C:\Users\ZHOU\.codex\skills\goutoujunshi`）
+- **桌面快捷方式**：`C:\Users\ZHOU\Desktop\狗头军师 Skill.lnk`
+- **运行校验结果**：`validate_skill.py` 全项通过（`goutoujunshi validation passed`），`memory_store.py status` 正常返回 JSON 状态。
 - **官方配套项目**：
   - [shengjidaguai-china/goutoujunshi-chat](https://github.com/shengjidaguai-china/goutoujunshi-chat)（738 Stars）：狗头军师 Chat（Python），面向 macOS 的微信读屏、关系分析与回复草稿悬浮窗工具（最新预览版 `v0.1.8-preview`）。
 - **安装使用方式**：

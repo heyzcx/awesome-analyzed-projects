@@ -18,7 +18,7 @@
 | 10 | [Daily Stock Analysis](projects/daily-stock-analysis.md) | `金融分析` `AI 股票` | [ZhuLinsen/daily_stock_analysis](https://github.com/ZhuLinsen/daily_stock_analysis) | `v3.35.0` | LLM 驱动的多市场股票智能分析系统，含决策仪表盘、Agent 问股与定时推送 | `C:\EXE\daily_stock_analysis` | 2026-12-05 |
 | 11 | [LocalSend](projects/localsend.md) | `跨端互传` `跨平台` | [localsend/localsend](https://github.com/localsend/localsend) | `v1.19.0` | 开源免费的跨平台局域网文件与文本互传工具（AirDrop 开源替代方案） | `C:\EXE\LocalSend` | 2026-12-05 |
 | 12 | [Our Free Model](projects/dsh-our-free-model.md) | `AI 网关` `免费模型` | [Ebony-Vinyl/dsh-our-free-model](https://github.com/Ebony-Vinyl/dsh-our-free-model) | `v3.0.0` | DSH 免费模型插件、独立多协议 AI 网关与 Tauri 桌面客户端（含 10 账号渠道与 77 家聚合注册表） | `C:\EXE\OurFreeModel` | 2026-12-06 |
-| 13 | [狗头军师](projects/goutoujunshi.md) | `AI Skill` `关系决策` | [shengjidaguai-china/goutoujunshi](https://github.com/shengjidaguai-china/goutoujunshi) | `main` | 先接住情绪再拆清事实的 AI 恋爱与关系决策 Skill，含跨学科知识库、ChatLab 适配与可撤销本地记忆 | 源码分析归档（未安装） | 2026-12-06 |
+| 13 | [狗头军师](projects/goutoujunshi.md) | `AI Skill` `关系决策` | [shengjidaguai-china/goutoujunshi](https://github.com/shengjidaguai-china/goutoujunshi) | `main` | 先接住情绪再拆清事实的 AI 恋爱与关系决策 Skill，含跨学科知识库、ChatLab 适配与可撤销本地记忆 | `C:\EXE\goutoujunshi`（已注册至 `.agents` / `.codex`） | 2026-12-06 |
 | 14 | [dsh-market](projects/dsh-market.md) | `DSH 插件` `插件市场` | [dsh-market/dsh-market](https://github.com/dsh-market/dsh-market) | `v1.86.1` | DSH 可视化插件市场，支持浏览 12,000+ 插件、安全扫描预览、一键装卸、主题换肤与 `/find-plugin` | DSH `web` profile（已装） | 2026-12-06 |
 | 15 | [dsh-pet](projects/dsh-pet.md) | `DSH 插件` `桌面宠物` | [PC2005-cloud/dsh-pet](https://github.com/PC2005-cloud/dsh-pet) | `v0.4.12` | 蓝色大肥鱼桌面宠物，含百余透明动画、物理拖拽、余额气泡与独立置顶桌面版 | DSH `web` profile + `C:\EXE\dsh-pet` | 2026-12-06 |
 | 16 | [dsh-douyin-agent](projects/dsh-douyin-agent.md) | `DSH 插件` `抖音自动化` | [LockyBee/dsh-douyin-agent](https://github.com/LockyBee/dsh-douyin-agent) | `v1.5.0` | DSH 原生抖音助手（`dsh-douyin-browser-local`），支持 Edge 自主刷抖音、人格记忆、好友互动与观看日报 | DSH `web` profile + `C:\EXE\dsh-douyin-agent` | 2026-12-06 |
@@ -28,6 +28,9 @@
 | 20 | [dsh-boot-animation](projects/dsh-boot-animation.md) | `DSH 插件` `启动动画` | [NativeDog1/dsh-boot-animation](https://github.com/NativeDog1/dsh-boot-animation) | `v0.6.7` | 每次打开 DSH 或钉住会话时播放全屏开机片头动画，支持 Esc 跳过与自定义视频 | DSH `web` profile（已装） | 2026-12-06 |
 | 21 | [DeepSeek Harness (`dsh`)](projects/deepseek-harness.md) | `AI Agent` `Cordis` `插件底座` | [deepseek-ai/deepseek-harness](https://github.com/deepseek-ai/deepseek-harness) | `v0.2.3-alpha.4` / `0.2.2-rc.5` | 「一切皆插件」的开源智能体框架（Agent Harness），基于 Cordis 底座与 Profile 分层组装驱动 Web/TUI/Desktop/SDK 全生态 | `C:\AI\Deepseek`（CLI `0.2.2-rc.5` + Desktop） | 2026-12-06 |
 | 22 | [SnipIt](projects/snipit.md) | `截图与标注` `GIF 录屏` `Windows 工具` | [svrforum/snipit](https://github.com/svrforum/snipit) | `v2.7.0` | 基于 .NET 9 的轻量便携 Windows 截图、标注编辑、GIF 录屏与离线 OCR 工具（提供 WPF 与 WinUI 3 双版本） | 源码分析归档（未部署） | 2026-12-06 |
+| 23 | [狗头军师 · Jev 自然回复](projects/goutoujunshi-jev.md) | `AI Skill` `去AI味` | [vectorAz/goutoujunshi-jev](https://github.com/vectorAz/goutoujunshi-jev) | `main` | 狗头军师知识库与 Jev 式去 AI 味短句起草、独立 8 维排序流程融合版 Codex Skill | `C:\EXE\goutoujunshi-jev`（已注册至 `.agents` / `.codex`） | 2026-12-06 |
+| 24 | [JevChat Windows](projects/jev-chat-windows.md) | `AI 助手` `Windows 客户端` | [jev-chat/jev-chat-windows](https://github.com/jev-chat/jev-chat-windows) | `v0.1.12` | 微信/KakaoTalk 旁挂聊天辅助工具：窗口截图 + 离线 RapidOCR + Jev 判断与三档候选一键填入 | `C:\EXE\jev-chat-windows` | 2026-12-06 |
+| 25 | [AI 恋爱大师 (yu-ai-agent)](projects/yu-ai-agent.md) | `AI 智能体` `Spring AI` | [liyupi/yu-ai-agent](https://github.com/liyupi/yu-ai-agent) | `master` | 基于 Java 21 + Spring Boot 3 + Spring AI + Vue 3 的 AI 恋爱大师应用与 ReAct 智能体 YuManus | `C:\EXE\yu-ai-agent`（配套 JDK `C:\EXE\jdk-21`） | 2026-12-06 |
 
 ---
 
@@ -45,6 +48,9 @@
 
 ### AI Agent 与垂直 Skill
 - **[狗头军师 (goutoujunshi)](projects/goutoujunshi.md)** — 涵盖情绪承接、事实/推测拆分、多对象比较与话术编排的关系决策 Skill；采用轻量路由 + 按需加载架构（20 篇知识库 + 23 篇实用指南），内置带同意门禁与来源准入校验的本地 SQLite 长期记忆脚本。
+- **[狗头军师 · Jev 自然回复 (goutoujunshi-jev)](projects/goutoujunshi-jev.md)** — 在完整保留狗头军师知识库与本地记忆能力的基础上，融合 Jev 式“起草前诊断—三档短句—独立 8 维排序—AI 味黑名单清理”自然回复流。
+- **[JevChat Windows (jev-chat-windows)](projects/jev-chat-windows.md)** — Windows PC 端聊天辅助悬浮窗（对应 `jev-chat-jarvis` 生态），通过窗口截图与离线 RapidOCR 读取对话，调用 Jev 判断意图风险并一键填入候选回复，发送永远手动。
+- **[AI 恋爱大师 (yu-ai-agent)](projects/yu-ai-agent.md)** — 程序员鱼皮团队开源的 Java 21 + Spring AI 全栈实战项目，包含具备多轮记忆与 RAG 知识库的「AI 恋爱大师」及基于 ReAct 模式的 `YuManus` 智能体。
 
 ### AI 模型与网关工具
 - **[Our Free Model](projects/dsh-our-free-model.md)** — 集成免密免费车道、10 个账号渠道与 77 家聚合提供商的多形态 AI 模型网关与 DSH 插件，内置 OpenAI/Anthropic 本地转发、RTK 工具输出压缩、智能降级链与 137 个原生扩展市场。
