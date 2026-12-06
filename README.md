@@ -19,10 +19,26 @@
 | 11 | [LocalSend](projects/localsend.md) | `跨端互传` `跨平台` | [localsend/localsend](https://github.com/localsend/localsend) | `v1.19.0` | 开源免费的跨平台局域网文件与文本互传工具（AirDrop 开源替代方案） | `C:\EXE\LocalSend` | 2026-12-05 |
 | 12 | [Our Free Model](projects/dsh-our-free-model.md) | `AI 网关` `免费模型` | [Ebony-Vinyl/dsh-our-free-model](https://github.com/Ebony-Vinyl/dsh-our-free-model) | `v3.0.0` | DSH 免费模型插件、独立多协议 AI 网关与 Tauri 桌面客户端（含 10 账号渠道与 77 家聚合注册表） | `C:\EXE\OurFreeModel` | 2026-12-06 |
 | 13 | [狗头军师](projects/goutoujunshi.md) | `AI Skill` `关系决策` | [shengjidaguai-china/goutoujunshi](https://github.com/shengjidaguai-china/goutoujunshi) | `main` | 先接住情绪再拆清事实的 AI 恋爱与关系决策 Skill，含跨学科知识库、ChatLab 适配与可撤销本地记忆 | 源码分析归档（未安装） | 2026-12-06 |
+| 14 | [dsh-market](projects/dsh-market.md) | `DSH 插件` `插件市场` | [dsh-market/dsh-market](https://github.com/dsh-market/dsh-market) | `v1.86.1` | DSH 可视化插件市场，支持浏览 12,000+ 插件、安全扫描预览、一键装卸、主题换肤与 `/find-plugin` | DSH `web` profile（已装） | 2026-12-06 |
+| 15 | [dsh-pet](projects/dsh-pet.md) | `DSH 插件` `桌面宠物` | [PC2005-cloud/dsh-pet](https://github.com/PC2005-cloud/dsh-pet) | `v0.4.12` | 蓝色大肥鱼桌面宠物，含百余透明动画、物理拖拽、余额气泡与独立置顶桌面版 | DSH `web` profile + `C:\EXE\dsh-pet` | 2026-12-06 |
+| 16 | [dsh-douyin-agent](projects/dsh-douyin-agent.md) | `DSH 插件` `抖音自动化` | [LockyBee/dsh-douyin-agent](https://github.com/LockyBee/dsh-douyin-agent) | `v1.5.0` | DSH 原生抖音助手（`dsh-douyin-browser-local`），支持 Edge 自主刷抖音、人格记忆、好友互动与观看日报 | DSH `web` profile + `C:\EXE\dsh-douyin-agent` | 2026-12-06 |
+| 17 | [DeepSeek-Balance-Whale-Widget](projects/dsh-whale-widget.md) | `DSH 插件` `余额监控` | [MeteorNOX/DeepSeek-Balance-Whale-Widget](https://github.com/MeteorNOX/DeepSeek-Balance-Whale-Widget) | `v0.4.2` | DSH 右下角小鲸鱼记账挂件（`dsh-whale-widget`），显示 API 余额、今日已用、每轮消耗与峰谷定价 | DSH `web` profile（已装） | 2026-12-06 |
+| 18 | [dsh-ops](projects/dsh-ops.md) | `DSH 插件` `效率工具` | [T-Auto/dsh-ops](https://github.com/T-Auto/dsh-ops) | `v0.5.7` | DSH 底层文件与命令行工具插件，Windows 内置轻量 `niubash`、动态工具加载与省 Token 优化 | DSH `web` profile（已装） | 2026-12-06 |
+| 19 | [billion-context](projects/billion-context.md) | `DSH 插件` `上下文压缩` | [ranxianglei/billion-context](https://github.com/ranxianglei/billion-context) | `v0.1.219` | 超长上下文压缩插件（100K 窗口支撑亿级 Token 会话，约省 5x Token），支持 DSH 与多款 CLI | DSH `web` profile（已装） | 2026-12-06 |
+| 20 | [dsh-boot-animation](projects/dsh-boot-animation.md) | `DSH 插件` `启动动画` | [NativeDog1/dsh-boot-animation](https://github.com/NativeDog1/dsh-boot-animation) | `v0.6.7` | 每次打开 DSH 或钉住会话时播放全屏开机片头动画，支持 Esc 跳过与自定义视频 | DSH `web` profile（已装） | 2026-12-06 |
 
 ---
 
 ## 分类导航
+
+### DeepSeek Harness (DSH) 生态插件
+- **[dsh-market](projects/dsh-market.md)** — DSH 可视化插件市场，内置静态权限扫描、一键主题换肤、收藏推荐与对话内 `/find-plugin` 检索。
+- **[dsh-pet](projects/dsh-pet.md)** — 蓝色大肥鱼桌面宠物插件与独立桌面版，支持百余透明动画、物理甩抛与会话余额气泡联动。
+- **[dsh-douyin-agent](projects/dsh-douyin-agent.md)** — 大肥鱼抖音助手插件与独立客户端，在专用 Edge 中自主观看抖音、更新兴趣记忆与生成观看日报。
+- **[DeepSeek-Balance-Whale-Widget](projects/dsh-whale-widget.md)** — DSH 右下角小鲸鱼余额挂件，支持滚字动画、每轮对话真实 Token 扣费提示与工作日峰谷电价式时段提醒。
+- **[dsh-ops](projects/dsh-ops.md)** — 省 Token 的 DSH 底层工具插件，Windows 随包提供轻量 `niubash` 替代 `pwsh`，支持按需动态工具加载。
+- **[billion-context](projects/billion-context.md)** — 面向超长会话的高保真上下文压缩插件，让 100K 窗口亦可承载长周期多轮开发任务。
+- **[dsh-boot-animation](projects/dsh-boot-animation.md)** — 免构建无版本门禁的 DSH 开机片头动画插件，支持钉住指定会话与替换自定义片源。
 
 ### AI Agent 与垂直 Skill
 - **[狗头军师 (goutoujunshi)](projects/goutoujunshi.md)** — 涵盖情绪承接、事实/推测拆分、多对象比较与话术编排的关系决策 Skill；采用轻量路由 + 按需加载架构（20 篇知识库 + 23 篇实用指南），内置带同意门禁与来源准入校验的本地 SQLite 长期记忆脚本。
