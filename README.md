@@ -15,10 +15,14 @@
 | 7 | [pymobiledevice3](projects/pymobiledevice3.md) | `底层库` `iOS` | [doronz88/pymobiledevice3](https://github.com/doronz88/pymobiledevice3) | `v11.69.1` | 纯 Python 3 实现的 iOS 开发者隧道（tunneld）与系统调试底层库 | 技术底座参考（未安装） | 2026-12-05 |
 | 8 | [UxPlay](projects/uxplay.md) | `AirPlay` `投屏` | [FDH2/UxPlay](https://github.com/FDH2/UxPlay) | `v1.73.7` | 开源免费的跨平台 AirPlay 画面与音频镜像接收端实现 | 备选组件参考（未安装） | 2026-12-05 |
 | 9 | [ESP32 iPhone Agent](projects/esp32-iphone-agent.md) | `AI Agent` `ESP32` | [onehumanbeing/esp32-iphone-agent](https://github.com/onehumanbeing/esp32-iphone-agent) | `v1.0.15` | 结合 ESP32-S3 硬件 HID 与 AirPlay 的免越狱 iPhone AI 自动操控方案 | 硬件路线参考（未部署） | 2026-12-05 |
+| 10 | [Daily Stock Analysis](projects/daily-stock-analysis.md) | `金融分析` `AI 股票` | [ZhuLinsen/daily_stock_analysis](https://github.com/ZhuLinsen/daily_stock_analysis) | `v3.35.0` | LLM 驱动的多市场股票智能分析系统，含决策仪表盘、Agent 问股与定时推送 | 已完成调研（暂未部署） | 2026-12-05 |
 
 ---
 
 ## 分类导航
+
+### 金融与量化工具
+- **[Daily Stock Analysis](projects/daily-stock-analysis.md)** — 支持 A/港/美/日/韩/台股的 AI 每日分析与决策仪表盘，支持 GitHub Actions 零成本定时推送与本地 WebUI / 桌面版。
 
 ### 下载工具
 - **[Gopeed](projects/gopeed.md)** — 无广告、无强制登录的现代多协议下载器，支持扩展市场与 NAS 7×24 挂机。
