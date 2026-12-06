@@ -34,7 +34,12 @@
 
 ## 本地部署与使用信息
 
-- **当前状态**：源码与 Release 调研归档（未本地部署；若需部署请按规范下载至 `C:\Users\ZHOU\Downloads` 并解压/放置于 `C:\EXE\SnipIt`）。
+- **当前状态**：已部署并验证运行（WPF 便携版 `v2.7.0`，进程驻留与无响应检测均正常）。
+- **安装包保存路径**：
+  - `C:\Users\ZHOU\Downloads\SnipIt-v2.7.0.exe`（SHA-256：`63C40F518FC5BA17CD068160F3833BBBB15452D77E12847A9F559B8FFAE24E3E`）
+  - `C:\Users\ZHOU\Downloads\SnipIt-v2.7.0-SHA256SUMS.txt`
+- **本地部署路径**：`C:\EXE\SnipIt\SnipIt.exe`
+- **桌面快捷方式**：`C:\Users\ZHOU\Desktop\SnipIt.lnk`
 - **官方下载（v2.7.0）**：
   - WPF 便携版：`https://github.com/svrforum/snipit/releases/download/v2.7.0/SnipIt.exe`
   - WinUI 便携版：`https://github.com/svrforum/snipit/releases/download/v2.7.0/SnipIt-WinUI.exe`
