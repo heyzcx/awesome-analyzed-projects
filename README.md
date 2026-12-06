@@ -33,7 +33,7 @@
 | 25 | [AI 恋爱大师 (yu-ai-agent)](projects/yu-ai-agent.md) | `AI 智能体` `Spring AI` | [liyupi/yu-ai-agent](https://github.com/liyupi/yu-ai-agent) | `master` | 基于 Java 21 + Spring Boot 3 + Spring AI + Vue 3 的 AI 恋爱大师应用与 ReAct 智能体 YuManus | `C:\EXE\yu-ai-agent`（配套 JDK `C:\EXE\jdk-21`） | 2026-12-06 |
 | 26 | [ADBKeyBoard](projects/adb-keyboard.md) | `Android 自动化` `ADB 工具` | [senzhk/ADBKeyBoard](https://github.com/senzhk/ADBKeyBoard) | `main` | 通过 ADB Base64 广播向安卓输入框无损输入中文与 Emoji 的虚拟输入法 | `C:\EXE\dsh-phone-agent`（APK 保留于 `Downloads`） | 2026-12-06 |
 | 27 | [uiautomator2](projects/uiautomator2.md) | `Android 自动化` `Python 库` | [openatx/uiautomator2](https://github.com/openatx/uiautomator2) | `v3.9.0` | 高速 Android UI 节点树提取与自动化 Python 引擎（约 1 秒提取全屏控件层级） | Python 3.12（已接入 `C:\EXE\dsh-phone-agent`） | 2026-12-06 |
-| 28 | [刘晓艳行动 (liuxiaoyan-action)](projects/liuxiaoyan-action.md) | `英语学习` `背单词游戏` `Godot` | [gityuanbao/liuxiaoyan-action](https://github.com/gityuanbao/liuxiaoyan-action) | `v58.1` | 融合《三角洲行动》干员玩法、刘晓艳语音梗与 FSRS 6 记忆算法的跨平台背单词闯关游戏 | 仅调研分析（提供网页即玩/Release 下载） | 2026-12-06 |
+| 28 | [刘晓艳行动 (liuxiaoyan-action)](projects/liuxiaoyan-action.md) | `英语学习` `背单词游戏` `Godot` | [gityuanbao/liuxiaoyan-action](https://github.com/gityuanbao/liuxiaoyan-action) | `v58.1` | 融合《三角洲行动》干员玩法、刘晓艳语音梗与 FSRS 6 记忆算法的跨平台背单词闯关游戏 | `C:\EXE\liuxiaoyan-action` | 2026-12-06 |
 
 ---
 

@@ -29,19 +29,24 @@
 
 ## 本地部署与访问信息
 
-- **当前状态**：已完成源码与 Release 调研分析（暂未安装部署至本地 `C:\EXE`）。
+- **当前状态**：已完成官方 `v58.1` Windows 版下载、SHA-256 校验、本地部署与启动验证（主窗口 `刘晓艳行动` 正常拉起且响应正常）。
+- **安装包保存路径**：
+  - `C:\Users\ZHOU\Downloads\LiuxiaoyanAction-v58.1-Windows.exe`（SHA-256：`29CEF0DE1C3E658ECA5AED5211A8B606B9C833AA2F7BBF5ABFFBDA760C88CB2E`）
+  - `C:\Users\ZHOU\Downloads\SHA256SUMS-v58.1.txt`
+- **本地部署路径**：`C:\EXE\liuxiaoyan-action\LiuxiaoyanAction.exe`
+  - 首次运行会自动解压并校验游戏本体、离线发音库（`speech.zip`）与内置运行时（`runtime/node.exe` + `runtime/server.cjs`）至 `%LOCALAPPDATA%\LiuxiaoyanAction\versions\v58.1-b9f2171297d0b29c\`，学习存档写入 `%APPDATA%\Godot\app_userdata\刘晓艳行动`。
+- **桌面快捷方式**：`C:\Users\ZHOU\Desktop\刘晓艳行动.lnk`
 - **免安装体验入口**：
   - GitHub Pages 试玩版：https://gityuanbao.github.io/liuxiaoyan-action/
   - B 站 Toy 在线版：https://www.bilibili.com/toy/liuxiaoyan-action/index.html
-- **官方安装包（Release）**：
-  - Windows (`v58.1`，159.9 MB)：`https://github.com/gityuanbao/liuxiaoyan-action/releases/download/v58.1/LiuxiaoyanAction-v58.1-Windows.exe`
+- **其他平台官方包（Release）**：
   - macOS Universal (`v58.1`，222.3 MB)：`https://github.com/gityuanbao/liuxiaoyan-action/releases/download/v58.1/LiuxiaoyanAction-v58.1-macOS-Universal.zip`
   - Android ARM64 (`v58`，132.7 MB)：`https://github.com/gityuanbao/liuxiaoyan-action/releases/download/v58/LiuxiaoyanAction-v58-Android-Native.apk`
-- **本地源码运行要求**：需 **Godot 4.5.1 标准版** 与 **Node.js 22.18+**（可通过环境变量 `WORD_GAME_NODE` 指定 Node 路径）；网页本地预览可在仓库根目录执行 `python -m http.server 8000 --bind 127.0.0.1 --directory docs`。
+- **本地源码运行要求**：若自行从源码调试运行，需 **Godot 4.5.1 标准版** 与 **Node.js 22.18+**（可通过环境变量 `WORD_GAME_NODE` 指定 Node 路径）；网页本地预览可在仓库根目录执行 `python -m http.server 8000 --bind 127.0.0.1 --directory docs`。
 
 ## 避坑与注意事项
 
-1. **源码运行与桌面版 Node.js 22.18+ 环境要求**：`godot/scripts/game_bridge.gd` 启动玩法后端时会依次查找 `WORD_GAME_NODE`、`C:/Program Files/nodejs/node.exe` 与 `PATH` 中的 `node`，并依赖 Node 22.18+ 的原生 `.ts` 导入能力；若本地未安装满足版本的 Node.js，桌面端可能会报错 `未找到 Node.js 22.18+`。如无特殊离线需求，优先使用网页版或 B 站 Toy 更省心。
+1. **官方打包版 vs 源码运行的环境差异**：官方 `v58.1` Windows EXE 实测随包内置了 `runtime/node.exe` 与打包后的 `runtime/server.cjs`，普通玩家双击即可开箱即用，**无需额外安装 Node.js**；仅当从 GitHub 源码直接运行 Godot 工程时，`godot/scripts/game_bridge.gd` 才需要依次查找 `WORD_GAME_NODE`、`C:/Program Files/nodejs/node.exe` 或全局 `node` 来原生运行 `.ts` 模块。
 2. **协议与二创素材版权边界**：项目仓库根目录下 `COPYRIGHT.md` 声明新增内容归属制作方版权，并非整库 MIT 开源；同时角色立绘、哈弗币图标与语音切片二创自《三角洲行动》官方素材及 B 站课堂剪辑视频，仅限个人学习与非商业交流体验，不可用于商业用途或打包倒卖。
 3. **词书覆盖范围与考纲差异**：内置 5 本词书由 `ECDICT` 按考试标签筛选生成，且剔除了短语词组、仅保留纯英文字母词头，与出版社商业词汇书或当年最新考纲存在差异；备考核心高频短语时建议利用「自定义词书」功能自行导入补充。
 4. **多端功能差异与存档防丢**：
