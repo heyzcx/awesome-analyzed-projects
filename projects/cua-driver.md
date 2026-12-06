@@ -27,7 +27,7 @@
 
 ## 本地部署与访问信息
 
-- **当前状态**：已下载 `v0.73.1` Windows x64 二进制包、校验 SHA-256 并部署；`cua-driver doctor` 全部 `[ok]`（仅一条 `warn`：当前无前台窗口，属正常提示）。`cua-driver call list_apps` 实测在本机挂起无返回，已手动终止，尚未验证实际操控能力。
+- **当前状态**：已完成 `v0.73.1` 下载、SHA-256 校验、本地部署与实机运行验证（`doctor` 通过；启动 `serve` 守护进程后，`call get_screen_size '{}'` 与 `call check_permissions '{}'` 均正常返回 `1920x1080@1.25x` 与 `uia: true, post_message: true`）。
 - **安装包保存路径**：`C:\Users\ZHOU\Downloads\cua-driver-rs-0.73.1-windows-x86_64-binary.zip`（SHA-256：`7A8CE0F05B86F4AF8D5E13DAA266ACD7DA3F7A926C88541187FE8937E1428AD9`）及 `cua-driver-rs-v0.73.1-checksums.txt`
 - **本地部署路径**：`C:\EXE\cua-driver\cua-driver.exe`（同目录含 `cua-driver-uia.exe`、`cua_driver_sdk.dll` 等）
 - **桌面快捷方式**：`C:\Users\ZHOU\Desktop\Cua Driver.lnk`（指向部署目录；CLI 工具无图形界面）
