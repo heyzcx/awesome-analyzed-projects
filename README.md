@@ -26,12 +26,14 @@
 | 18 | [dsh-ops](projects/dsh-ops.md) | `DSH 插件` `效率工具` | [T-Auto/dsh-ops](https://github.com/T-Auto/dsh-ops) | `v0.5.7` | DSH 底层文件与命令行工具插件，Windows 内置轻量 `niubash`、动态工具加载与省 Token 优化 | DSH `web` profile（已装） | 2026-12-06 |
 | 19 | [billion-context](projects/billion-context.md) | `DSH 插件` `上下文压缩` | [ranxianglei/billion-context](https://github.com/ranxianglei/billion-context) | `v0.1.219` | 超长上下文压缩插件（100K 窗口支撑亿级 Token 会话，约省 5x Token），支持 DSH 与多款 CLI | DSH `web` profile（已装） | 2026-12-06 |
 | 20 | [dsh-boot-animation](projects/dsh-boot-animation.md) | `DSH 插件` `启动动画` | [NativeDog1/dsh-boot-animation](https://github.com/NativeDog1/dsh-boot-animation) | `v0.6.7` | 每次打开 DSH 或钉住会话时播放全屏开机片头动画，支持 Esc 跳过与自定义视频 | DSH `web` profile（已装） | 2026-12-06 |
+| 21 | [DeepSeek Harness (`dsh`)](projects/deepseek-harness.md) | `AI Agent` `Cordis` `插件底座` | [deepseek-ai/deepseek-harness](https://github.com/deepseek-ai/deepseek-harness) | `v0.2.3-alpha.4` / `0.2.2-rc.5` | 「一切皆插件」的开源智能体框架（Agent Harness），基于 Cordis 底座与 Profile 分层组装驱动 Web/TUI/Desktop/SDK 全生态 | `C:\AI\Deepseek`（CLI `0.2.2-rc.5` + Desktop） | 2026-12-06 |
 
 ---
 
 ## 分类导航
 
-### DeepSeek Harness (DSH) 生态插件
+### DeepSeek Harness (DSH) 底座与生态插件
+- **[DeepSeek Harness (`dsh`)](projects/deepseek-harness.md)** — DeepSeek AI 开源的「一切皆插件」智能体框架底座，基于 Cordis 驱动可替换的模型、工具、沙箱、持久化日志、多端交互与多智能体协作能力。
 - **[dsh-market](projects/dsh-market.md)** — DSH 可视化插件市场，内置静态权限扫描、一键主题换肤、收藏推荐与对话内 `/find-plugin` 检索。
 - **[dsh-pet](projects/dsh-pet.md)** — 蓝色大肥鱼桌面宠物插件与独立桌面版，支持百余透明动画、物理甩抛与会话余额气泡联动。
 - **[dsh-douyin-agent](projects/dsh-douyin-agent.md)** — 大肥鱼抖音助手插件与独立客户端，在专用 Edge 中自主观看抖音、更新兴趣记忆与生成观看日报。
