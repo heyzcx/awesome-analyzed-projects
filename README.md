@@ -35,6 +35,8 @@
 | 27 | [uiautomator2](projects/uiautomator2.md) | `Android 自动化` `Python 库` | [openatx/uiautomator2](https://github.com/openatx/uiautomator2) | `v3.9.0` | 高速 Android UI 节点树提取与自动化 Python 引擎（约 1 秒提取全屏控件层级） | Python 3.12（已接入 `C:\EXE\dsh-phone-agent`） | 2026-12-06 |
 | 28 | [刘晓艳行动 (liuxiaoyan-action)](projects/liuxiaoyan-action.md) | `英语学习` `背单词游戏` `Godot` | [gityuanbao/liuxiaoyan-action](https://github.com/gityuanbao/liuxiaoyan-action) | `v58.1` | 融合《三角洲行动》干员玩法、刘晓艳语音梗与 FSRS 6 记忆算法的跨平台背单词闯关游戏 | `C:\EXE\liuxiaoyan-action` | 2026-12-06 |
 | 29 | [一二和布布 (YIERBUBU)](projects/yierbubu.md) | `桌面宠物` `Tauri v2` `Rust` | [RedIce007/YIERBUBU](https://github.com/RedIce007/YIERBUBU) | `v0.1.0` / `main` | Rust + Tauri v2 + Canvas 2D 打造的透明置顶敲键盘桌面宠物，含双角色换班、揉头捏脸与 9 种生态待机彩蛋 | `C:\EXE\YIERBUBU` | 2026-12-06 |
+| 30 | [Bun](projects/bun.md) | `运行时` `开发工具` | [oven-sh/bun](https://github.com/oven-sh/bun) | `v1.4.5` | 基于 Zig 与 JSC 的高速 JS/TS 运行时，同步用于 DSH 免费模型车道推理传输 | `C:\EXE\bun` | 2026-12-06 |
+| 31 | [edge-tts](projects/edge-tts.md) | `AI 语音` `TTS` | [rany2/edge-tts](https://github.com/rany2/edge-tts) | `v7.4.2` | 毫秒级神经语音合成 Python 工具，驱动大肥鱼百灵鸟甜美语音播报与微信发语音 | Python 3.12（已接入 `C:\EXE\dsh-phone-agent`） | 2026-12-06 |
 
 ---
 
@@ -90,6 +92,8 @@
 - **[ESP32 iPhone Agent](projects/esp32-iphone-agent.md)** — 基于 ESP32-S3 模拟物理 HID 的 iPhone AI 自动化控制方案。
 - **[ADBKeyBoard](projects/adb-keyboard.md)** — 通过 `ADB_INPUT_B64` 广播解决 `adb shell input text` 无法输入中文问题的安卓虚拟输入法。
 - **[uiautomator2](projects/uiautomator2.md)** — 相比原生 `uiautomator dump` 快约 8 倍的 Python 安卓控件树解析库，已整合用于 DSH 手机控制。
+- **[Bun](projects/bun.md)** — 超高速 JS/TS 运行时，已配置为本机 `OurFreeModel` 免费车道运行时（`C:\EXE\bun\bun.exe`）。
+- **[edge-tts](projects/edge-tts.md)** — 轻量高保真神经语音合成库，已集成进 `dsh-phone-agent` 为大肥鱼提供百灵鸟甜美声线。
 
 ---
 
