@@ -106,3 +106,7 @@
 - **安装包保留路径**：`C:\Users\ZHOU\Downloads`
 - **软件本地部署目录**：`C:\EXE\<软件名称>`
 - **检索方式**：在本仓库页面直接使用 `Ctrl+F`（或 GitHub 仓库内搜索）检索项目名称、功能关键词或本地路径。
+| 34 | [AstrBot](projects/astrbot.md) | `QQ机器人` `Agent` | [AstrBotDevs/AstrBot](https://github.com/AstrBotDevs/AstrBot) | `v4.30.0-beta.2` | 多平台聊天机器人与 Agent 框架，支持 MCP、人格、TTS 与 OneBot(aiocqhttp) 接入 | `B:\AI\qqbot\AstrBot`（WebUI 6185，OneBot 反向 WS 6199，已接入 dsh-phone-agent MCP） | 2026-12-06 |
+| 35 | [SnowLuma](projects/snowluma.md) | `QQ协议端` `OneBot` | [TomyJan/SnowLuma](https://github.com/TomyJan/SnowLuma) | `v2.4.2` | NapCatQQ 下架后的活跃继任者，提供 OneBot v11 与 WebUI(5099) | `C:\EXE\SnowLuma`（启动：`start_snowluma.cmd`） | 2026-12-06 |
+| 36 | [dafeiyu-astrbot](projects/dafeiyu-astrbot.md) | `大肥鱼` `AstrBot 人格套件` | [whyever77/dafeiyu-astrbot](https://github.com/whyever77/dafeiyu-astrbot) | `main` | 大肥鱼人格、日程感知插件与部署工具包 | `C:\EXE\dafeiyu-astrbot` | 2026-12-06 |
+| 37 | [Breeze TTS 2 (BreezeBlue)](projects/breeze-tts.md) | `AI 语音` `情感TTS` | [breezeblue-ai/breeze-tts](https://github.com/breezeblue-ai/breeze-tts) | `Apache-2.0` | 可用 instructions + guidance_scale 控制情绪的 TTS，本机无法自托管 | 云端 API，已接入 `C:\EXE\dsh-phone-agent`（`voice=breezeblue`） | 2026-12-06 |
