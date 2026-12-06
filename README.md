@@ -16,6 +16,7 @@
 | 8 | [UxPlay](projects/uxplay.md) | `AirPlay` `投屏` | [FDH2/UxPlay](https://github.com/FDH2/UxPlay) | `v1.73.7` | 开源免费的跨平台 AirPlay 画面与音频镜像接收端实现 | 备选组件参考（未安装） | 2026-12-05 |
 | 9 | [ESP32 iPhone Agent](projects/esp32-iphone-agent.md) | `AI Agent` `ESP32` | [onehumanbeing/esp32-iphone-agent](https://github.com/onehumanbeing/esp32-iphone-agent) | `v1.0.15` | 结合 ESP32-S3 硬件 HID 与 AirPlay 的免越狱 iPhone AI 自动操控方案 | 硬件路线参考（未部署） | 2026-12-05 |
 | 10 | [Daily Stock Analysis](projects/daily-stock-analysis.md) | `金融分析` `AI 股票` | [ZhuLinsen/daily_stock_analysis](https://github.com/ZhuLinsen/daily_stock_analysis) | `v3.35.0` | LLM 驱动的多市场股票智能分析系统，含决策仪表盘、Agent 问股与定时推送 | 已完成调研（暂未部署） | 2026-12-05 |
+| 11 | [LocalSend](projects/localsend.md) | `跨端互传` `跨平台` | [localsend/localsend](https://github.com/localsend/localsend) | `v1.19.0` | 开源免费的跨平台局域网文件与文本互传工具（AirDrop 开源替代方案） | `C:\EXE\LocalSend` | 2026-12-05 |
 
 ---
 
@@ -28,6 +29,7 @@
 - **[Gopeed](projects/gopeed.md)** — 无广告、无强制登录的现代多协议下载器，支持扩展市场与 NAS 7×24 挂机。
 
 ### 跨端互传
+- **[LocalSend](projects/localsend.md)** — 全平台免费开源局域网文件/文本互传工具，无需登录、不走云端，支持网页发送兜底。
 - **[NekoDrop](projects/nekodrop.md)** — 免 USB 网卡与虚拟机，支持 Intel / Realtek / MediaTek 指定无线网卡在 Windows 上原生收发 AirDrop，并实验性支持小米互传、Google Quick Share、华为分享与 LocalSend。
 
 ### 手机投屏与远程控制
