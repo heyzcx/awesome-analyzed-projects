@@ -28,12 +28,18 @@
 
 ## 本地状态与部署提示
 
-- **本地安装根目录**：`C:\AI\Deepseek`
-- **CLI 与启动器**：`C:\AI\Deepseek\bin\dsh.cmd`（当前版本 `0.2.2-rc.5`）
-- **Electron 桌面端**：`C:\AI\Deepseek\desktop\DeepSeek Harness.exe`（桌面壳版本 `44.7.0`）
-- **已配置 Profile**：
+- **官方安装包保存路径**：`C:\Users\ZHOU\Downloads\deepseek-harness-0.2.2-rc.5-win-x64.exe`（约 285.7 MB，SHA-512 与杭州深度求索官方数字签名已校验通过）
+- **规范本地部署目录**：`C:\EXE\DeepSeekHarness`（从官方安装包免安装解包部署，共 7,880 个文件 / 约 1.13 GB）
+- **主程序与 CLI 入口**：
+  - 桌面端主程序：`C:\EXE\DeepSeekHarness\DeepSeek Harness.exe`（`0.2.2-rc.5`）
+  - 命令行包装器：`C:\EXE\DeepSeekHarness\dsh.cmd`（转发至内置 `resources\runtime\cli\bin\dsh.cmd`，自动沿用 `DSH_HOME=C:\AI\Deepseek\config` 保留既有插件与配置）
+- **桌面快捷方式**：
+  - `C:\Users\ZHOU\Desktop\DeepSeek Harness.lnk`（启动桌面客户端）
+  - `C:\Users\ZHOU\Desktop\DeepSeek Harness WebUI.lnk`（一键启动 WebUI 并打开浏览器）
+- **已配置 Profile（共享 `C:\AI\Deepseek\config`）**：
   - `web`（`C:\AI\Deepseek\config\profiles\web`）：已挂载 `dshmarket`、`billion-context`、`dsh-ops`、`dsh-pet`、`dsh-douyin-browser-local`、`dsh-whale-widget`、`dsh-boot-animation`、`dsh-dafeiyu` 等社区插件
   - `desktop`（`C:\AI\Deepseek\config\profiles\desktop`）：由 Electron 桌面端独占维护
+- **运行校验结果**：已实测 `C:\EXE\DeepSeekHarness\dsh.cmd --version`（`0.2.2-rc.5`）、`--profile web --dump-config` 及 `dsh.cmd web --no-open`（监听 `127.0.0.1:3080` 正常、无 token 鉴权返回 401、`billion-context` 与 `llm-deepseek-account` 插件加载正常；校验后已释放测试端口）。
 - **常用运行方式**：
   - 通过 npm 快速体验：`npx @deepseek-ai/dsh web`（加 `--no-open` 可仅启动服务端）
   - 本机命令行启动：`C:\AI\Deepseek\bin\dsh.cmd web` / `C:\AI\Deepseek\bin\dsh.cmd headless "任务指令"`
