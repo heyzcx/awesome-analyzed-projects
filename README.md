@@ -34,7 +34,7 @@
 | 26 | [ADBKeyBoard](projects/adb-keyboard.md) | `Android 自动化` `ADB 工具` | [senzhk/ADBKeyBoard](https://github.com/senzhk/ADBKeyBoard) | `main` | 通过 ADB Base64 广播向安卓输入框无损输入中文与 Emoji 的虚拟输入法 | `C:\EXE\dsh-phone-agent`（APK 保留于 `Downloads`） | 2026-12-06 |
 | 27 | [uiautomator2](projects/uiautomator2.md) | `Android 自动化` `Python 库` | [openatx/uiautomator2](https://github.com/openatx/uiautomator2) | `v3.9.0` | 高速 Android UI 节点树提取与自动化 Python 引擎（约 1 秒提取全屏控件层级） | Python 3.12（已接入 `C:\EXE\dsh-phone-agent`） | 2026-12-06 |
 | 28 | [刘晓艳行动 (liuxiaoyan-action)](projects/liuxiaoyan-action.md) | `英语学习` `背单词游戏` `Godot` | [gityuanbao/liuxiaoyan-action](https://github.com/gityuanbao/liuxiaoyan-action) | `v58.1` | 融合《三角洲行动》干员玩法、刘晓艳语音梗与 FSRS 6 记忆算法的跨平台背单词闯关游戏 | `C:\EXE\liuxiaoyan-action` | 2026-12-06 |
-| 29 | [一二和布布 (YIERBUBU)](projects/yierbubu.md) | `桌面宠物` `Tauri v2` `Rust` | [RedIce007/YIERBUBU](https://github.com/RedIce007/YIERBUBU) | `v0.1.0` / `main` | Rust + Tauri v2 + Canvas 2D 打造的透明置顶敲键盘桌面宠物，含双角色换班、揉头捏脸与 9 种生态待机彩蛋 | 仅调研分析（提供官方包与源码构建指引） | 2026-12-06 |
+| 29 | [一二和布布 (YIERBUBU)](projects/yierbubu.md) | `桌面宠物` `Tauri v2` `Rust` | [RedIce007/YIERBUBU](https://github.com/RedIce007/YIERBUBU) | `v0.1.0` / `main` | Rust + Tauri v2 + Canvas 2D 打造的透明置顶敲键盘桌面宠物，含双角色换班、揉头捏脸与 9 种生态待机彩蛋 | `C:\EXE\YIERBUBU` | 2026-12-06 |
 
 ---
 

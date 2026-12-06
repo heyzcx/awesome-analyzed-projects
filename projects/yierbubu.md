@@ -35,7 +35,12 @@
 
 ## 本地部署与访问信息
 
-- **当前状态**：已完成源码架构、安全性与版本差异深度分析（暂未下载安装至本地 `C:\EXE`）。
+- **当前状态**：已完成官方 `v0.1.0` 安装包下载、SHA-256 校验、静默安装至 `C:\EXE\YIERBUBU` 与实机启动校验（`yierbubu.exe` 与内嵌 `msedgewebview2.exe` 均正常运行）。
+- **安装包保存路径**：
+  - `C:\Users\ZHOU\Downloads\YIERBUBU_0.1.0_x64-setup.exe`（SHA-256：`FD6F59D5399BAD39179E9EC6A24EA33CD700369045C1FDAF865522035F0B6577`）
+  - `C:\Users\ZHOU\Downloads\YIERBUBU-v0.1.0-SHA256SUMS.txt`
+- **本地部署路径**：`C:\EXE\YIERBUBU\yierbubu.exe`（配置保存于 `%APPDATA%\local.yierbubu.app\desktop.json`）
+- **桌面快捷方式**：`C:\Users\ZHOU\Desktop\YIERBUBU.lnk`
 - **官方下载（`v0.1.0`）**：
   - Windows NSIS 安装包：`https://github.com/RedIce007/YIERBUBU/releases/download/v0.1.0/YIERBUBU_0.1.0_x64-setup.exe`
   - macOS Universal DMG：`https://github.com/RedIce007/YIERBUBU/releases/download/v0.1.0/YIERBUBU_0.1.0_universal.dmg`
