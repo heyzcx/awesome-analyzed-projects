@@ -4,11 +4,17 @@
 
 ## 目录索引
 
-| 序号 | 项目名称 | 分类标签 | 原项目仓库 | 收录版本 | 核心定位 | 本地部署路径 | 归档日期 |
+| 序号 | 项目名称 | 分类标签 | 原项目仓库 | 收录版本 | 核心定位 | 本地部署路径 / 状态 | 归档日期 |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
 | 1 | [Gopeed](projects/gopeed.md) | `下载工具` `跨平台` | [GopeedLab/gopeed](https://github.com/GopeedLab/gopeed) | `v2.0.0` | Go + Flutter 打造的开源轻量高速下载器，支持 HTTP/BT/磁力/M3U8 与扩展插件 | `C:\EXE\Gopeed` | 2026-12-05 |
-| 2 | [NekoDrop](projects/nekodrop.md) | `跨端互传` `AirDrop` | [zheznanohana/nekodrop](https://github.com/zheznanohana/nekodrop) | `v2.7.1` | 使用笔记本自带无线网卡在 Windows 上原生收发 AirDrop 及多生态互传 | `C:\EXE\NekoDrop` | 2026-12-05 |
+| 2 | [NekoDrop](projects/nekodrop.md) | `跨端互传` `AirDrop` | [zheznanohana/nekodrop](https://github.com/zheznanohana/nekodrop) | `v2.7.1` | 使用笔记本自带无线网卡在 Windows 上原生收发 AirDrop 及多生态互传 | `C:\EXE\NekoDrop`（待管理员安装） | 2026-12-05 |
 | 3 | [GitHub CLI](projects/github-cli.md) | `开发工具` `GitHub` `CLI` | [cli/cli](https://github.com/cli/cli) | `v2.106.1` | GitHub 官方命令行工具，支持浏览器 OAuth 登录、仓库管理与 API 自动化 | `C:\EXE\gh` | 2026-12-05 |
+| 4 | [iPhoneMirror](projects/iphonemirror.md) | `投屏反控` `iOS` | [RayrenSX/iPhoneMirror](https://github.com/RayrenSX/iPhoneMirror) | `v1.8.5-pre7` | Windows 上基于 USB/AirPlay 与开发者 HID/蓝牙的 iPhone/iPad 投屏反控工具 | `%LOCALAPPDATA%\Programs\iPhoneMirror` | 2026-12-05 |
+| 5 | [Escrcpy](projects/escrcpy.md) | `投屏反控` `Android` | [viarotel-org/escrcpy](https://github.com/viarotel-org/escrcpy) | `v3.3.1` | 基于 `scrcpy` 的图形化安卓设备实时投屏与键鼠控制桌面客户端 | `C:\EXE\远控\Escrcpy` | 2026-12-05 |
+| 6 | [QtScrcpy](projects/qtscrcpy.md) | `投屏反控` `Android` | [barry-ran/QtScrcpy](https://github.com/barry-ran/QtScrcpy) | `v4.2.1` | 基于 Qt 与 `scrcpy` 的安卓投屏、多机群控与手游键鼠映射工具 | `C:\EXE\QtScrcpy` | 2026-12-05 |
+| 7 | [pymobiledevice3](projects/pymobiledevice3.md) | `底层库` `iOS` | [doronz88/pymobiledevice3](https://github.com/doronz88/pymobiledevice3) | `v11.69.1` | 纯 Python 3 实现的 iOS 开发者隧道（tunneld）与系统调试底层库 | 技术底座参考（未安装） | 2026-12-05 |
+| 8 | [UxPlay](projects/uxplay.md) | `AirPlay` `投屏` | [FDH2/UxPlay](https://github.com/FDH2/UxPlay) | `v1.73.7` | 开源免费的跨平台 AirPlay 画面与音频镜像接收端实现 | 备选组件参考（未安装） | 2026-12-05 |
+| 9 | [ESP32 iPhone Agent](projects/esp32-iphone-agent.md) | `AI Agent` `ESP32` | [onehumanbeing/esp32-iphone-agent](https://github.com/onehumanbeing/esp32-iphone-agent) | `v1.0.15` | 结合 ESP32-S3 硬件 HID 与 AirPlay 的免越狱 iPhone AI 自动操控方案 | 硬件路线参考（未部署） | 2026-12-05 |
 
 ---
 
@@ -20,8 +26,16 @@
 ### 跨端互传
 - **[NekoDrop](projects/nekodrop.md)** — 免 USB 网卡与虚拟机，支持 Intel / Realtek / MediaTek 指定无线网卡在 Windows 上原生收发 AirDrop，并实验性支持小米互传、Google Quick Share、华为分享与 LocalSend。
 
-### 开发与效率工具
+### 手机投屏与远程控制
+- **[iPhoneMirror](projects/iphonemirror.md)** — Windows 开源 iOS 投屏反控首选，覆盖 iOS 17.4+ USB 原生 HID 触控与老版本蓝牙控制。
+- **[Escrcpy](projects/escrcpy.md)** — 安卓日常投屏与键鼠反控主力客户端，界面现代、延迟极低。
+- **[QtScrcpy](projects/qtscrcpy.md)** — 适合安卓多机群控与手游键鼠按键映射的绿色便携工具。
+- **[UxPlay](projects/uxplay.md)** — 纯开源 AirPlay 接收端组件（仅收画面与声音，不含反控）。
+
+### 开发与底层自动化
 - **[GitHub CLI](projects/github-cli.md)** — GitHub 官方命令行客户端（`gh`），已配置为本地自动归档收藏库与点 Star 的核心工具。
+- **[pymobiledevice3](projects/pymobiledevice3.md)** — iOS 17+ 开发者隧道与 DDI 挂载的核心 Python 开源底座。
+- **[ESP32 iPhone Agent](projects/esp32-iphone-agent.md)** — 基于 ESP32-S3 模拟物理 HID 的 iPhone AI 自动化控制方案。
 
 ---
 
