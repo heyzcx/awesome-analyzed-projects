@@ -38,6 +38,7 @@
 | 30 | [Bun](projects/bun.md) | `运行时` `开发工具` | [oven-sh/bun](https://github.com/oven-sh/bun) | `v1.4.5` | 基于 Zig 与 JSC 的高速 JS/TS 运行时，同步用于 DSH 免费模型车道推理传输 | `C:\EXE\bun` | 2026-12-06 |
 | 31 | [edge-tts](projects/edge-tts.md) | `AI 语音` `TTS` | [rany2/edge-tts](https://github.com/rany2/edge-tts) | `v7.4.2` | 毫秒级神经语音合成 Python 工具，驱动大肥鱼百灵鸟甜美语音播报与微信发语音 | Python 3.12（已接入 `C:\EXE\dsh-phone-agent`） | 2026-12-06 |
 | 32 | [Wi-Fi Optimizer](projects/wifi-optimizer.md) | `AI Skill` `网络排障` `Wi-Fi` | [zemul/wifi-optimizer](https://github.com/zemul/wifi-optimizer) | `main` | 面向 macOS / Windows 的 Wi-Fi 深度排查与优化 Skill（只读采集、长尾尖峰分析、近场离频定位与可回滚调优） | `C:\EXE\wifi-optimizer`（已注册至 `.agents` / `.codex`） | 2026-12-06 |
+| 33 | [Cua Driver](projects/cua-driver.md) | `Computer-Use` `MCP Server` `Rust` | [trycua/cua](https://github.com/trycua/cua) | `v0.73.1` | 基于系统原生无障碍树与后台无焦点交付（Background Delivery）的跨平台桌面 GUI 自动化驱动，支持 MCP / CLI / Python & TS SDK | 仅调研分析（提供官方包与一键安装指引） | 2026-12-06 |
 
 ---
 
@@ -96,6 +97,7 @@
 - **[uiautomator2](projects/uiautomator2.md)** — 相比原生 `uiautomator dump` 快约 8 倍的 Python 安卓控件树解析库，已整合用于 DSH 手机控制。
 - **[Bun](projects/bun.md)** — 超高速 JS/TS 运行时，已配置为本机 `OurFreeModel` 免费车道运行时（`C:\EXE\bun\bun.exe`）。
 - **[edge-tts](projects/edge-tts.md)** — 轻量高保真神经语音合成库，已集成进 `dsh-phone-agent` 为大肥鱼提供百灵鸟甜美声线。
+- **[Cua Driver (trycua/cua)](projects/cua-driver.md)** — Rust 实现的跨平台 Computer-Use 底层驱动，结合 Windows UIA / macOS AX 无障碍树令牌与后台无焦点交付，提供 stdio MCP、CLI 与 UniFFI 多语言 SDK。
 
 ---
 
