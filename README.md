@@ -31,6 +31,8 @@
 | 23 | [狗头军师 · Jev 自然回复](projects/goutoujunshi-jev.md) | `AI Skill` `去AI味` | [vectorAz/goutoujunshi-jev](https://github.com/vectorAz/goutoujunshi-jev) | `main` | 狗头军师知识库与 Jev 式去 AI 味短句起草、独立 8 维排序流程融合版 Codex Skill | `C:\EXE\goutoujunshi-jev`（已注册至 `.agents` / `.codex`） | 2026-12-06 |
 | 24 | [JevChat Windows](projects/jev-chat-windows.md) | `AI 助手` `Windows 客户端` | [jev-chat/jev-chat-windows](https://github.com/jev-chat/jev-chat-windows) | `v0.1.12` | 微信/KakaoTalk 旁挂聊天辅助工具：窗口截图 + 离线 RapidOCR + Jev 判断与三档候选一键填入 | `C:\EXE\jev-chat-windows` | 2026-12-06 |
 | 25 | [AI 恋爱大师 (yu-ai-agent)](projects/yu-ai-agent.md) | `AI 智能体` `Spring AI` | [liyupi/yu-ai-agent](https://github.com/liyupi/yu-ai-agent) | `master` | 基于 Java 21 + Spring Boot 3 + Spring AI + Vue 3 的 AI 恋爱大师应用与 ReAct 智能体 YuManus | `C:\EXE\yu-ai-agent`（配套 JDK `C:\EXE\jdk-21`） | 2026-12-06 |
+| 26 | [ADBKeyBoard](projects/adb-keyboard.md) | `Android 自动化` `ADB 工具` | [senzhk/ADBKeyBoard](https://github.com/senzhk/ADBKeyBoard) | `main` | 通过 ADB Base64 广播向安卓输入框无损输入中文与 Emoji 的虚拟输入法 | `C:\EXE\dsh-phone-agent`（APK 保留于 `Downloads`） | 2026-12-06 |
+| 27 | [uiautomator2](projects/uiautomator2.md) | `Android 自动化` `Python 库` | [openatx/uiautomator2](https://github.com/openatx/uiautomator2) | `v3.9.0` | 高速 Android UI 节点树提取与自动化 Python 引擎（约 1 秒提取全屏控件层级） | Python 3.12（已接入 `C:\EXE\dsh-phone-agent`） | 2026-12-06 |
 
 ---
 
@@ -78,6 +80,8 @@
 - **[GitHub CLI](projects/github-cli.md)** — GitHub 官方命令行客户端（`gh`），已配置为本地自动归档收藏库与点 Star 的核心工具。
 - **[pymobiledevice3](projects/pymobiledevice3.md)** — iOS 17+ 开发者隧道与 DDI 挂载的核心 Python 开源底座。
 - **[ESP32 iPhone Agent](projects/esp32-iphone-agent.md)** — 基于 ESP32-S3 模拟物理 HID 的 iPhone AI 自动化控制方案。
+- **[ADBKeyBoard](projects/adb-keyboard.md)** — 通过 `ADB_INPUT_B64` 广播解决 `adb shell input text` 无法输入中文问题的安卓虚拟输入法。
+- **[uiautomator2](projects/uiautomator2.md)** — 相比原生 `uiautomator dump` 快约 8 倍的 Python 安卓控件树解析库，已整合用于 DSH 手机控制。
 
 ---
 
