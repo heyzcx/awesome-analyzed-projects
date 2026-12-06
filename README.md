@@ -17,7 +17,7 @@
 | 9 | [ESP32 iPhone Agent](projects/esp32-iphone-agent.md) | `AI Agent` `ESP32` | [onehumanbeing/esp32-iphone-agent](https://github.com/onehumanbeing/esp32-iphone-agent) | `v1.0.15` | 结合 ESP32-S3 硬件 HID 与 AirPlay 的免越狱 iPhone AI 自动操控方案 | 硬件路线参考（未部署） | 2026-12-05 |
 | 10 | [Daily Stock Analysis](projects/daily-stock-analysis.md) | `金融分析` `AI 股票` | [ZhuLinsen/daily_stock_analysis](https://github.com/ZhuLinsen/daily_stock_analysis) | `v3.35.0` | LLM 驱动的多市场股票智能分析系统，含决策仪表盘、Agent 问股与定时推送 | `C:\EXE\daily_stock_analysis` | 2026-12-05 |
 | 11 | [LocalSend](projects/localsend.md) | `跨端互传` `跨平台` | [localsend/localsend](https://github.com/localsend/localsend) | `v1.19.0` | 开源免费的跨平台局域网文件与文本互传工具（AirDrop 开源替代方案） | `C:\EXE\LocalSend` | 2026-12-05 |
-| 12 | [Our Free Model](projects/dsh-our-free-model.md) | `AI 网关` `免费模型` | [Ebony-Vinyl/dsh-our-free-model](https://github.com/Ebony-Vinyl/dsh-our-free-model) | `v3.0.0` | DSH 免费模型插件、独立多协议 AI 网关与 Tauri 桌面客户端（含 10 账号渠道与 77 家聚合注册表） | 源码分析归档（未安装） | 2026-12-06 |
+| 12 | [Our Free Model](projects/dsh-our-free-model.md) | `AI 网关` `免费模型` | [Ebony-Vinyl/dsh-our-free-model](https://github.com/Ebony-Vinyl/dsh-our-free-model) | `v3.0.0` | DSH 免费模型插件、独立多协议 AI 网关与 Tauri 桌面客户端（含 10 账号渠道与 77 家聚合注册表） | `C:\EXE\OurFreeModel` | 2026-12-06 |
 | 13 | [狗头军师](projects/goutoujunshi.md) | `AI Skill` `关系决策` | [shengjidaguai-china/goutoujunshi](https://github.com/shengjidaguai-china/goutoujunshi) | `main` | 先接住情绪再拆清事实的 AI 恋爱与关系决策 Skill，含跨学科知识库、ChatLab 适配与可撤销本地记忆 | 源码分析归档（未安装） | 2026-12-06 |
 
 ---

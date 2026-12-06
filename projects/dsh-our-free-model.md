@@ -33,11 +33,14 @@
 
 ## 本地状态与部署提示
 
-- **当前状态**：深度调研与源码分析（暂未在本机执行安装或部署）
-- **官方获取渠道**：
-  - GitHub Releases（推荐桌面端用户）：`Our.Free.Model_3.0.0_x64-setup.exe` 或插件包 `dsh-our-free-model-3.0.0.tgz`
-  - npm（需注意 scope）：`npm i @ebony-vinyl/dsh-our-free-model@3.0.0`
-  - 源码独立启动：`git clone` 后在 Node `^22.19.0 || >=24.0.0` 环境下执行 `npm run start:standalone`
+- **安装包保存路径**：`C:\Users\ZHOU\Downloads\Our.Free.Model_3.0.0_x64-setup.exe`（SHA-256 校验通过，保留 `SHA256SUMS`）
+- **本地部署目录**：`C:\EXE\OurFreeModel`（v3.0.0 Windows 桌面客户端，内置 Node 运行时与服务核心）
+- **主程序入口**：`C:\EXE\OurFreeModel\ofm-desktop.exe`
+- **桌面快捷方式**：`C:\Users\ZHOU\Desktop\Our Free Model.lnk`
+- **本地数据与默认网关端口**：`C:\Users\ZHOU\.our-free-model`，独立服务监听 `http://127.0.0.1:18900`（`/health` 已校验 HTTP 200）
+- **其他获取方式**：
+  - DSH 插件形态：`npm i @ebony-vinyl/dsh-our-free-model@3.0.0` 或下载 Release `dsh-our-free-model-3.0.0.tgz`
+  - 源码独立启动：在 Node `^22.19.0 || >=24.0.0` 环境下执行 `npm run start:standalone`
 - **避坑与安全提醒**：
   - **警惕 npm 裸名包**：npm 上不带 scope 的 `dsh-our-free-model` 为第三方修改打包，与官方仓库代码不一致且缺失签名清单与安全更新校验；务必使用带 `@ebony-vinyl/` scope 的官方包或 Release 制品。
   - **免费池与 EAC 隐私边界**：Kilo 免费池声明可能记录 prompt 用于改进服务；EAC 渠道会把整形后的完整请求体（含提示词、上下文与附件）发往维护者网关；**切勿向免费车道或共享网关发送密码、密钥、个人隐私或商业机密**，敏感任务请使用自有 API Key 或本地模型。
