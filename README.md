@@ -43,6 +43,7 @@
 | 35 | [SnowLuma](projects/snowluma.md) | `QQ协议端` `OneBot` | [TomyJan/SnowLuma](https://github.com/TomyJan/SnowLuma) | `v2.4.2` | NapCatQQ 下架后的活跃继任者，提供 OneBot v11 与 WebUI(5099) | `C:\EXE\SnowLuma`（启动：`start_snowluma.cmd`） | 2026-12-06 |
 | 36 | [dafeiyu-astrbot](projects/dafeiyu-astrbot.md) | `大肥鱼` `AstrBot 人格套件` | [whyever77/dafeiyu-astrbot](https://github.com/whyever77/dafeiyu-astrbot) | `main` | 大肥鱼人格、日程感知插件与部署工具包 | `C:\EXE\dafeiyu-astrbot` | 2026-12-06 |
 | 37 | [Breeze TTS 2 (BreezeBlue)](projects/breeze-tts.md) | `AI 语音` `情感TTS` | [breezeblue-ai/breeze-tts](https://github.com/breezeblue-ai/breeze-tts) | `Apache-2.0` | 可用 instructions + guidance_scale 控制情绪的 TTS，本机无法自托管 | 云端 API，已接入 `C:\EXE\dsh-phone-agent`（`voice=breezeblue`） | 2026-12-06 |
+| 38 | [GTweak](projects/gtweak.md) | `Windows 优化` `系统精简` `WPF` | [Greedeks/GTweak](https://github.com/Greedeks/GTweak) | `5.5.8` | 便携式 Windows 10/11 系统精简、反遥测、服务调优、界面定制与 TrustedInstaller 工具箱 | 仅调研分析（提供官方单文件包与高危项避坑说明） | 2026-12-06 |
 
 ### QQ 机器人与情感语音
 - **[AstrBot](projects/astrbot.md)** — 多平台 Agent 机器人框架，已接入 dsh-phone-agent MCP。
@@ -77,8 +78,9 @@
 ### 金融与量化工具
 - **[Daily Stock Analysis](projects/daily-stock-analysis.md)** — 支持 A/港/美/日/韩/台股的 AI 每日分析与决策仪表盘，支持 GitHub Actions 零成本定时推送与本地 WebUI / 桌面版。
 
-### 桌面效率与截图录屏
+### 桌面效率与系统调优
 - **[SnipIt](projects/snipit.md)** — 基于 .NET 9 / C# 13 的轻量便携 Windows 截图、标注编辑、GIF 录屏与离线 OCR 工具，同时提供传统 WPF 版与现代 WinUI 3 版。
+- **[GTweak](projects/gtweak.md)** — 基于 `.NET Framework 4.8` + `WPF-UI` 的单文件 Windows 10/11 系统精简、反遥测、服务优化与界面调优工具，含系统还原点备份与 `TrustedInstaller` 脚本执行器。
 
 ### 教育与语言学习
 - **[刘晓艳行动 (liuxiaoyan-action)](projects/liuxiaoyan-action.md)** — 基于 Godot 4.5.1 与 `ts-fsrs`（FSRS 6）打造的背单词闯关游戏，融合《三角洲行动》干员招募/远征 Boss 战与刘晓艳课堂语音反馈，内置中考至考研 5 套 ECDICT 词书并支持自定义词表导入。
