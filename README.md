@@ -8,6 +8,7 @@
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
 | 1 | [Gopeed](projects/gopeed.md) | `下载工具` `跨平台` | [GopeedLab/gopeed](https://github.com/GopeedLab/gopeed) | `v2.0.0` | Go + Flutter 打造的开源轻量高速下载器，支持 HTTP/BT/磁力/M3U8 与扩展插件 | `C:\EXE\Gopeed` | 2026-12-05 |
 | 2 | [NekoDrop](projects/nekodrop.md) | `跨端互传` `AirDrop` | [zheznanohana/nekodrop](https://github.com/zheznanohana/nekodrop) | `v2.7.1` | 使用笔记本自带无线网卡在 Windows 上原生收发 AirDrop 及多生态互传 | `C:\EXE\NekoDrop` | 2026-12-05 |
+| 3 | [GitHub CLI](projects/github-cli.md) | `开发工具` `GitHub` `CLI` | [cli/cli](https://github.com/cli/cli) | `v2.106.1` | GitHub 官方命令行工具，支持浏览器 OAuth 登录、仓库管理与 API 自动化 | `C:\EXE\gh` | 2026-12-05 |
 
 ---
 
@@ -18,6 +19,9 @@
 
 ### 跨端互传
 - **[NekoDrop](projects/nekodrop.md)** — 免 USB 网卡与虚拟机，支持 Intel / Realtek / MediaTek 指定无线网卡在 Windows 上原生收发 AirDrop，并实验性支持小米互传、Google Quick Share、华为分享与 LocalSend。
+
+### 开发与效率工具
+- **[GitHub CLI](projects/github-cli.md)** — GitHub 官方命令行客户端（`gh`），已配置为本地自动归档收藏库与点 Star 的核心工具。
 
 ---
 
