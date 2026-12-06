@@ -36,8 +36,14 @@ GitHub 上存在多个同名或高度相近的项目，选型时需注意区分�
 
 ## 本地部署与使用信息
 
-- **当前状态**：已完成源码指令与同类项目对比审计（尚未克隆安装至本地技能目录，可按需接入）。
-- **即用方式**：直接在对话中指定读取 `https://raw.githubusercontent.com/zemul/wifi-optimizer/main/SKILL.md` 执行只读诊断，或克隆至本地 Agent Skills 目录（如 `C:\Users\ZHOU\.agents\skills\wifi-optimizer`）。
+- **当前状态**：已完成本地部署并实际运行首轮只读诊断（Windows 11 + `Killer AX1650i`）。
+- **源码压缩包保留路径**：`C:\Users\ZHOU\Downloads\wifi-optimizer-main.zip`（12,957 字节，SHA-256：`A9D368318ABF0A68C2EC0A5012478BE34568F6DABB3000807BD14BF4C40C90E9`）
+- **本地部署与 Skill 注册目录**：
+  - `C:\EXE\wifi-optimizer`
+  - `C:\Users\ZHOU\.agents\skills\wifi-optimizer`
+  - `C:\Users\ZHOU\.codex\skills\wifi-optimizer`
+- **桌面快捷方式**：`C:\Users\ZHOU\Desktop\Wi-Fi Optimizer Skill.lnk`
+- **使用方式**：在 Codex / Claude Code / Antigravity 中直接触发 `wifi-optimizer`（中文触发词：`Wi-Fi 卡顿`、`延迟高`、`丢包`、`信道优化` 等）。
 
 ## 避坑与注意事项
 

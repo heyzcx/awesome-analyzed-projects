@@ -37,7 +37,7 @@
 | 29 | [一二和布布 (YIERBUBU)](projects/yierbubu.md) | `桌面宠物` `Tauri v2` `Rust` | [RedIce007/YIERBUBU](https://github.com/RedIce007/YIERBUBU) | `v0.1.0` / `main` | Rust + Tauri v2 + Canvas 2D 打造的透明置顶敲键盘桌面宠物，含双角色换班、揉头捏脸与 9 种生态待机彩蛋 | `C:\EXE\YIERBUBU` | 2026-12-06 |
 | 30 | [Bun](projects/bun.md) | `运行时` `开发工具` | [oven-sh/bun](https://github.com/oven-sh/bun) | `v1.4.5` | 基于 Zig 与 JSC 的高速 JS/TS 运行时，同步用于 DSH 免费模型车道推理传输 | `C:\EXE\bun` | 2026-12-06 |
 | 31 | [edge-tts](projects/edge-tts.md) | `AI 语音` `TTS` | [rany2/edge-tts](https://github.com/rany2/edge-tts) | `v7.4.2` | 毫秒级神经语音合成 Python 工具，驱动大肥鱼百灵鸟甜美语音播报与微信发语音 | Python 3.12（已接入 `C:\EXE\dsh-phone-agent`） | 2026-12-06 |
-| 32 | [Wi-Fi Optimizer](projects/wifi-optimizer.md) | `AI Skill` `网络排障` `Wi-Fi` | [zemul/wifi-optimizer](https://github.com/zemul/wifi-optimizer) | `main` | 面向 macOS / Windows 的 Wi-Fi 深度排查与优化 Skill（只读采集、长尾尖峰分析、近场离频定位与可回滚调优） | 仅调研分析（纯 `SKILL.md` 指令，按需即用） | 2026-12-06 |
+| 32 | [Wi-Fi Optimizer](projects/wifi-optimizer.md) | `AI Skill` `网络排障` `Wi-Fi` | [zemul/wifi-optimizer](https://github.com/zemul/wifi-optimizer) | `main` | 面向 macOS / Windows 的 Wi-Fi 深度排查与优化 Skill（只读采集、长尾尖峰分析、近场离频定位与可回滚调优） | `C:\EXE\wifi-optimizer`（已注册至 `.agents` / `.codex`） | 2026-12-06 |
 
 ---
 
