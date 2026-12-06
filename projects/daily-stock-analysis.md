@@ -19,7 +19,12 @@
 
 ## 本地状态与部署提示
 
-- **当前状态**：已完成深度调研与归档（尚未本地安装；如需部署可优先下载官方 Release 的 Windows 便携版至 `C:\EXE\daily_stock_analysis`）。
+- **安装包保存路径**：`C:\Users\ZHOU\Downloads\daily-stock-analysis-windows-noinstall-v3.35.0.zip`
+- **本地部署目录**：`C:\EXE\daily_stock_analysis`（Windows 免安装便携版）
+- **主程序入口**：`C:\EXE\daily_stock_analysis\Daily Stock Analysis.exe`
+- **内置后端引擎**：`C:\EXE\daily_stock_analysis\resources\backend\stock_analysis\stock_analysis.exe`
+- **桌面快捷方式**：`C:\Users\ZHOU\Desktop\Daily Stock Analysis.lnk`
+- **金融工具专库**：已同步收录至专属金融工具仓库 [heyzcx/awesome-finance-tools](https://github.com/heyzcx/awesome-finance-tools)
 - **避坑提醒**：
   - 免费行情源（AkShare / Baostock / YFinance）受上游限流与接口变动影响，长期稳定批量分析建议配置 `TUSHARE_TOKEN`、`TICKPLUS_API_KEY` 或港美股 `Longbridge` 等 Token 型数据源。
   - 若不配置搜索 API（如 SerpAPI / Tavily / 博查 / SearXNG），消息面与催化因素深度会明显下降。
