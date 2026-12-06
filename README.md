@@ -37,6 +37,7 @@
 | 29 | [一二和布布 (YIERBUBU)](projects/yierbubu.md) | `桌面宠物` `Tauri v2` `Rust` | [RedIce007/YIERBUBU](https://github.com/RedIce007/YIERBUBU) | `v0.1.0` / `main` | Rust + Tauri v2 + Canvas 2D 打造的透明置顶敲键盘桌面宠物，含双角色换班、揉头捏脸与 9 种生态待机彩蛋 | `C:\EXE\YIERBUBU` | 2026-12-06 |
 | 30 | [Bun](projects/bun.md) | `运行时` `开发工具` | [oven-sh/bun](https://github.com/oven-sh/bun) | `v1.4.5` | 基于 Zig 与 JSC 的高速 JS/TS 运行时，同步用于 DSH 免费模型车道推理传输 | `C:\EXE\bun` | 2026-12-06 |
 | 31 | [edge-tts](projects/edge-tts.md) | `AI 语音` `TTS` | [rany2/edge-tts](https://github.com/rany2/edge-tts) | `v7.4.2` | 毫秒级神经语音合成 Python 工具，驱动大肥鱼百灵鸟甜美语音播报与微信发语音 | Python 3.12（已接入 `C:\EXE\dsh-phone-agent`） | 2026-12-06 |
+| 32 | [Wi-Fi Optimizer](projects/wifi-optimizer.md) | `AI Skill` `网络排障` `Wi-Fi` | [zemul/wifi-optimizer](https://github.com/zemul/wifi-optimizer) | `main` | 面向 macOS / Windows 的 Wi-Fi 深度排查与优化 Skill（只读采集、长尾尖峰分析、近场离频定位与可回滚调优） | 仅调研分析（纯 `SKILL.md` 指令，按需即用） | 2026-12-06 |
 
 ---
 
@@ -57,6 +58,7 @@
 - **[狗头军师 · Jev 自然回复 (goutoujunshi-jev)](projects/goutoujunshi-jev.md)** — 在完整保留狗头军师知识库与本地记忆能力的基础上，融合 Jev 式“起草前诊断—三档短句—独立 8 维排序—AI 味黑名单清理”自然回复流。
 - **[JevChat Windows (jev-chat-windows)](projects/jev-chat-windows.md)** — Windows PC 端聊天辅助悬浮窗（对应 `jev-chat-jarvis` 生态），通过窗口截图与离线 RapidOCR 读取对话，调用 Jev 判断意图风险并一键填入候选回复，发送永远手动。
 - **[AI 恋爱大师 (yu-ai-agent)](projects/yu-ai-agent.md)** — 程序员鱼皮团队开源的 Java 21 + Spring AI 全栈实战项目，包含具备多轮记忆与 RAG 知识库的「AI 恋爱大师」及基于 ReAct 模式的 `YuManus` 智能体。
+- **[Wi-Fi Optimizer (zemul/wifi-optimizer)](projects/wifi-optimizer.md)** — 零依赖的 Wi-Fi 深度排查与优化 Agent Skill，覆盖 Windows/macOS 只读命令、无线最后一跳长尾尖峰定位（AWDL/附近共享离频/160MHz 占道）与可回滚调优（内含 `iAmCorey/wifi-optimizer` 等同类项目对比）。
 
 ### AI 模型与网关工具
 - **[Our Free Model](projects/dsh-our-free-model.md)** — 集成免密免费车道、10 个账号渠道与 77 家聚合提供商的多形态 AI 模型网关与 DSH 插件，内置 OpenAI/Anthropic 本地转发、RTK 工具输出压缩、智能降级链与 137 个原生扩展市场。
