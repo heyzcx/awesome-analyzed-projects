@@ -27,6 +27,7 @@
 | 19 | [billion-context](projects/billion-context.md) | `DSH 插件` `上下文压缩` | [ranxianglei/billion-context](https://github.com/ranxianglei/billion-context) | `v0.1.219` | 超长上下文压缩插件（100K 窗口支撑亿级 Token 会话，约省 5x Token），支持 DSH 与多款 CLI | DSH `web` profile（已装） | 2026-12-06 |
 | 20 | [dsh-boot-animation](projects/dsh-boot-animation.md) | `DSH 插件` `启动动画` | [NativeDog1/dsh-boot-animation](https://github.com/NativeDog1/dsh-boot-animation) | `v0.6.7` | 每次打开 DSH 或钉住会话时播放全屏开机片头动画，支持 Esc 跳过与自定义视频 | DSH `web` profile（已装） | 2026-12-06 |
 | 21 | [DeepSeek Harness (`dsh`)](projects/deepseek-harness.md) | `AI Agent` `Cordis` `插件底座` | [deepseek-ai/deepseek-harness](https://github.com/deepseek-ai/deepseek-harness) | `v0.2.3-alpha.4` / `0.2.2-rc.5` | 「一切皆插件」的开源智能体框架（Agent Harness），基于 Cordis 底座与 Profile 分层组装驱动 Web/TUI/Desktop/SDK 全生态 | `C:\AI\Deepseek`（CLI `0.2.2-rc.5` + Desktop） | 2026-12-06 |
+| 22 | [SnipIt](projects/snipit.md) | `截图与标注` `GIF 录屏` `Windows 工具` | [svrforum/snipit](https://github.com/svrforum/snipit) | `v2.7.0` | 基于 .NET 9 的轻量便携 Windows 截图、标注编辑、GIF 录屏与离线 OCR 工具（提供 WPF 与 WinUI 3 双版本） | 源码分析归档（未部署） | 2026-12-06 |
 
 ---
 
@@ -50,6 +51,9 @@
 
 ### 金融与量化工具
 - **[Daily Stock Analysis](projects/daily-stock-analysis.md)** — 支持 A/港/美/日/韩/台股的 AI 每日分析与决策仪表盘，支持 GitHub Actions 零成本定时推送与本地 WebUI / 桌面版。
+
+### 桌面效率与截图录屏
+- **[SnipIt](projects/snipit.md)** — 基于 .NET 9 / C# 13 的轻量便携 Windows 截图、标注编辑、GIF 录屏与离线 OCR 工具，同时提供传统 WPF 版与现代 WinUI 3 版。
 
 ### 下载工具
 - **[Gopeed](projects/gopeed.md)** — 无广告、无强制登录的现代多协议下载器，支持扩展市场与 NAS 7×24 挂机。
