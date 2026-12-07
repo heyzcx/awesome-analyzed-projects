@@ -43,6 +43,8 @@
 | 35 | [SnowLuma](projects/snowluma.md) | `QQ协议端` `OneBot` | [TomyJan/SnowLuma](https://github.com/TomyJan/SnowLuma) | `v2.4.2` | NapCatQQ 下架后的活跃继任者，提供 OneBot v11 与 WebUI(5099) | `C:\EXE\SnowLuma`（启动：`start_snowluma.cmd`） | 2026-12-06 |
 | 36 | [dafeiyu-astrbot](projects/dafeiyu-astrbot.md) | `大肥鱼` `AstrBot 人格套件` | [whyever77/dafeiyu-astrbot](https://github.com/whyever77/dafeiyu-astrbot) | `main` | 大肥鱼人格、日程感知插件与部署工具包 | `C:\EXE\dafeiyu-astrbot` | 2026-12-06 |
 | 37 | [Breeze TTS 2 (BreezeBlue)](projects/breeze-tts.md) | `AI 语音` `情感TTS` | [breezeblue-ai/breeze-tts](https://github.com/breezeblue-ai/breeze-tts) | `Apache-2.0` | 可用 instructions + guidance_scale 控制情绪的 TTS，本机无法自托管 | 云端 API，已接入 `C:\EXE\dsh-phone-agent`（`voice=breezeblue`） | 2026-12-06 |
+| 38 | [Termux](projects/termux.md) | `Android Linux` `终端环境` | [termux/termux-app](https://github.com/termux/termux-app) | `v0.118.3` | 安卓原生 Linux 终端与包管理环境，用于在小米 MIX 2S 上本地 24h 独立托管 AstrBot 与语音桥接 | `C:\Users\ZHOU\Downloads\termux-app_v0.118.3+github-debug_arm64-v8a.apk`（已装入 MIX 2S） | 2026-12-07 |
+| 39 | [Lagrange.Core / OneBot](projects/lagrange-core.md) | `QQ协议端` `OneBot` `ARM64` | [LagrangeDev/Lagrange.Core](https://github.com/LagrangeDev/Lagrange.Core) | `nightly (net9.0 linux-arm64)` | 纯无头跨平台 NTQQ OneBot v11 协议端，不依赖桌面 QQ 客户端，适合安卓 Termux/proot ARM64 常驻 | `C:\Users\ZHOU\Downloads\Lagrange.OneBot_linux-arm64_net9.0_SelfContained.tar.gz`（已推送至 MIX 2S） | 2026-12-07 |
 | 38 | [GTweak](projects/gtweak.md) | `Windows 优化` `系统精简` `WPF` | [Greedeks/GTweak](https://github.com/Greedeks/GTweak) | `5.5.8` | 便携式 Windows 10/11 系统精简、反遥测、服务调优、界面定制与 TrustedInstaller 工具箱 | 仅调研分析（提供官方单文件包与高危项避坑说明） | 2026-12-06 |
 
 ### QQ 机器人与情感语音
@@ -50,6 +52,9 @@
 - **[SnowLuma](projects/snowluma.md)** — NapCatQQ 之后的 OneBot v11 协议端。
 - **[dafeiyu-astrbot](projects/dafeiyu-astrbot.md)** — 大肥鱼人格与插件套件。
 - **[Breeze TTS 2](projects/breeze-tts.md)** — 可控情绪的云端 TTS（voice=breezeblue）。
+
+- **[Termux](projects/termux.md)** — 安卓 ARM64 原生 Linux 环境，承载手机端大肥鱼全栈。
+- **[Lagrange.Core / OneBot](projects/lagrange-core.md)** — 免桌面 QQ 客户端的无头 ARM64 OneBot v11 协议端。
 
 ---
 
