@@ -46,6 +46,8 @@
 | 38 | [Termux](projects/termux.md) | `Android Linux` `终端环境` | [termux/termux-app](https://github.com/termux/termux-app) | `v0.118.3` | 安卓原生 Linux 终端与包管理环境，用于在小米 MIX 2S 上本地 24h 独立托管 AstrBot 与语音桥接 | `C:\Users\ZHOU\Downloads\termux-app_v0.118.3+github-debug_arm64-v8a.apk`（已装入 MIX 2S） | 2026-12-07 |
 | 39 | [Lagrange.Core / OneBot](projects/lagrange-core.md) | `QQ协议端` `OneBot` `ARM64` | [LagrangeDev/Lagrange.Core](https://github.com/LagrangeDev/Lagrange.Core) | `nightly (net9.0 linux-arm64)` | 纯无头跨平台 NTQQ OneBot v11 协议端，不依赖桌面 QQ 客户端，适合安卓 Termux/proot ARM64 常驻 | `C:\Users\ZHOU\Downloads\Lagrange.OneBot_linux-arm64_net9.0_SelfContained.tar.gz`（已推送至 MIX 2S） | 2026-12-07 |
 | 38 | [GTweak](projects/gtweak.md) | `Windows 优化` `系统精简` `WPF` | [Greedeks/GTweak](https://github.com/Greedeks/GTweak) | `5.5.8` | 便携式 Windows 10/11 系统精简、反遥测、服务调优、界面定制与 TrustedInstaller 工具箱 | 仅调研分析（提供官方单文件包与高危项避坑说明） | 2026-12-06 |
+| 40 | [Clash Verge Rev](projects/clash-verge-rev.md) | `网络代理` `Mihomo` `Tauri` | [clash-verge-rev/clash-verge-rev](https://github.com/clash-verge-rev/clash-verge-rev) | `v2.5.10` | 基于 Tauri + Rust 与 Mihomo 双内核的跨平台代理客户端，支持规则覆写与 TUN 模式 | `C:\EXE\VPN\ProxyClients\Clash-Verge-Rev` | 2026-12-07 |
+| 41 | [NekoBox for PC](projects/nekoray.md) | `网络代理` `sing-box` `Qt6` | [MatsuriDayo/nekoray](https://github.com/MatsuriDayo/nekoray) | `4.0.1` | 基于 Qt6 与 sing-box 核心的原生绿色便携代理客户端，配置全量落地本地 `config` 目录 | `C:\EXE\VPN\ProxyClients\NekoBox` | 2026-12-07 |
 
 ### QQ 机器人与情感语音
 - **[AstrBot](projects/astrbot.md)** — 多平台 Agent 机器人框架，已接入 dsh-phone-agent MCP。
@@ -95,6 +97,10 @@
 
 ### 下载工具
 - **[Gopeed](projects/gopeed.md)** — 无广告、无强制登录的现代多协议下载器，支持扩展市场与 NAS 7×24 挂机。
+
+### 网络代理与分流客户端
+- **[Clash Verge Rev](projects/clash-verge-rev.md)** — 基于 Tauri + Rust 与 Mihomo 双内核的跨平台代理客户端，支持多订阅、规则覆写与 TUN 模式（已无痕解包部署于 `C:\EXE\VPN\ProxyClients\Clash-Verge-Rev`）。
+- **[NekoBox for PC](projects/nekoray.md)** — 基于 Qt6 与 `sing-box` 核心的原生绿色便携代理客户端，配置与日志全量落地本地 `config` 目录（部署于 `C:\EXE\VPN\ProxyClients\NekoBox`）。
 
 ### 跨端互传
 - **[LocalSend](projects/localsend.md)** — 全平台免费开源局域网文件/文本互传工具，无需登录、不走云端，支持网页发送兜底。
