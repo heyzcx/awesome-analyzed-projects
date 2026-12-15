@@ -48,6 +48,7 @@
 | 38 | [GTweak](projects/gtweak.md) | `Windows 优化` `系统精简` `WPF` | [Greedeks/GTweak](https://github.com/Greedeks/GTweak) | `5.5.8` | 便携式 Windows 10/11 系统精简、反遥测、服务调优、界面定制与 TrustedInstaller 工具箱 | 仅调研分析（提供官方单文件包与高危项避坑说明） | 2026-12-06 |
 | 40 | [Clash Verge Rev](projects/clash-verge-rev.md) | `网络代理` `Mihomo` `Tauri` | [clash-verge-rev/clash-verge-rev](https://github.com/clash-verge-rev/clash-verge-rev) | `v2.5.10` | 基于 Tauri + Rust 与 Mihomo 双内核的跨平台代理客户端，支持规则覆写与 TUN 模式 | `C:\EXE\VPN\ProxyClients\Clash-Verge-Rev` | 2026-12-07 |
 | 41 | [NekoBox for PC](projects/nekoray.md) | `网络代理` `sing-box` `Qt6` | [MatsuriDayo/nekoray](https://github.com/MatsuriDayo/nekoray) | `4.0.1` | 基于 Qt6 与 sing-box 核心的原生绿色便携代理客户端，配置全量落地本地 `config` 目录 | `C:\EXE\VPN\ProxyClients\NekoBox` | 2026-12-07 |
+| 42 | [Antigravity 2.x 中文汉化包](projects/antigravity2-cn.md) | `汉化工具` `Antigravity` `Node.js` | [qqxpee/antigravity2-cn](https://github.com/qqxpee/antigravity2-cn) | `v2.40.0_001` | 面向 Google Antigravity 2.x 的零依赖纯 Node.js 汉化套件，支持简/繁/英 0 秒热切、Swarm/Sidecar 深度汉化与一键还原 | `C:\EXE\antigravity2-cn` | 2026-12-15 |
 
 ### QQ 机器人与情感语音
 - **[AstrBot](projects/astrbot.md)** — 多平台 Agent 机器人框架，已接入 dsh-phone-agent MCP。
@@ -86,6 +87,7 @@
 - **[Daily Stock Analysis](projects/daily-stock-analysis.md)** — 支持 A/港/美/日/韩/台股的 AI 每日分析与决策仪表盘，支持 GitHub Actions 零成本定时推送与本地 WebUI / 桌面版。
 
 ### 桌面效率与系统调优
+- **[Antigravity 2.x 中文汉化包 (antigravity2-cn)](projects/antigravity2-cn.md)** — 面向 Google Antigravity 2.x 桌面端的零依赖纯 Node.js 中文汉化套件，严格隔离代码与对话正文，支持设置内 0 秒热切简/繁/英三语与一键还原。
 - **[SnipIt](projects/snipit.md)** — 基于 .NET 9 / C# 13 的轻量便携 Windows 截图、标注编辑、GIF 录屏与离线 OCR 工具，同时提供传统 WPF 版与现代 WinUI 3 版。
 - **[GTweak](projects/gtweak.md)** — 基于 `.NET Framework 4.8` + `WPF-UI` 的单文件 Windows 10/11 系统精简、反遥测、服务优化与界面调优工具，含系统还原点备份与 `TrustedInstaller` 脚本执行器。
 
