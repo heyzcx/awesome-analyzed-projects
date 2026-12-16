@@ -50,6 +50,7 @@
 | 41 | [NekoBox for PC](projects/nekoray.md) | `网络代理` `sing-box` `Qt6` | [MatsuriDayo/nekoray](https://github.com/MatsuriDayo/nekoray) | `4.0.1` | 基于 Qt6 与 sing-box 核心的原生绿色便携代理客户端，配置全量落地本地 `config` 目录 | `C:\EXE\VPN\ProxyClients\NekoBox` | 2026-12-07 |
 | 42 | [Antigravity 2.x 中文汉化包](projects/antigravity2-cn.md) | `汉化工具` `Antigravity` `Node.js` | [qqxpee/antigravity2-cn](https://github.com/qqxpee/antigravity2-cn) | `v2.40.0_001` | 面向 Google Antigravity 2.x 的零依赖纯 Node.js 汉化套件，支持简/繁/英 0 秒热切、Swarm/Sidecar 深度汉化与一键还原 | `C:\EXE\antigravity2-cn` | 2026-12-15 |
 | 43 | [Gemini CLI](projects/gemini-cli.md) | `AI Agent` `CLI` `MCP` | [google-gemini/gemini-cli](https://github.com/google-gemini/gemini-cli) | `v0.74.0` | Google 官方开源 Gemini 终端智能体，本地挂载 `@modelcontextprotocol/server-filesystem` 安全读写电脑指定目录 | `C:\EXE\gemini-cli` | 2026-12-16 |
+| 44 | [Magpie](projects/magpie.md) | `AI 网关` `多号切换` `Go` | [yetone/magpie](https://github.com/yetone/magpie) | `v0.1.6632` | Go 开源本地 AI 订阅聚合与多号切换网关，支持 100+ Agent 混用、5 种智能配额路由、缓存粘性、单号独立代理与本地隐私脱敏 | 仅调研分析（未部署） | 2026-12-16 |
 
 ### QQ 机器人与情感语音
 - **[AstrBot](projects/astrbot.md)** — 多平台 Agent 机器人框架，已接入 dsh-phone-agent MCP。
@@ -83,6 +84,7 @@
 - **[Wi-Fi Optimizer (zemul/wifi-optimizer)](projects/wifi-optimizer.md)** — 零依赖的 Wi-Fi 深度排查与优化 Agent Skill，覆盖 Windows/macOS 只读命令、无线最后一跳长尾尖峰定位（AWDL/附近共享离频/160MHz 占道）与可回滚调优（内含 `iAmCorey/wifi-optimizer` 等同类项目对比）。
 
 ### AI 模型与网关工具
+- **[Magpie (yetone/magpie)](projects/magpie.md)** — Go 编写的现象级开源本地 AI 订阅聚合与多号切换网关（49k+ Stars），将 Claude/ChatGPT/Copilot/Gemini/Antigravity/国产 Coding Plan 池化到 `127.0.0.1:3425`，支持 5 种智能路由无感故障转移、Prompt Cache 粘性、单账号独立代理与本地隐私脱敏。
 - **[Our Free Model](projects/dsh-our-free-model.md)** — 集成免密免费车道、10 个账号渠道与 77 家聚合提供商的多形态 AI 模型网关与 DSH 插件，内置 OpenAI/Anthropic 本地转发、RTK 工具输出压缩、智能降级链与 137 个原生扩展市场。
 
 ### 金融与量化工具
