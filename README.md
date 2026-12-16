@@ -49,6 +49,7 @@
 | 40 | [Clash Verge Rev](projects/clash-verge-rev.md) | `网络代理` `Mihomo` `Tauri` | [clash-verge-rev/clash-verge-rev](https://github.com/clash-verge-rev/clash-verge-rev) | `v2.5.10` | 基于 Tauri + Rust 与 Mihomo 双内核的跨平台代理客户端，支持规则覆写与 TUN 模式 | `C:\EXE\VPN\ProxyClients\Clash-Verge-Rev` | 2026-12-07 |
 | 41 | [NekoBox for PC](projects/nekoray.md) | `网络代理` `sing-box` `Qt6` | [MatsuriDayo/nekoray](https://github.com/MatsuriDayo/nekoray) | `4.0.1` | 基于 Qt6 与 sing-box 核心的原生绿色便携代理客户端，配置全量落地本地 `config` 目录 | `C:\EXE\VPN\ProxyClients\NekoBox` | 2026-12-07 |
 | 42 | [Antigravity 2.x 中文汉化包](projects/antigravity2-cn.md) | `汉化工具` `Antigravity` `Node.js` | [qqxpee/antigravity2-cn](https://github.com/qqxpee/antigravity2-cn) | `v2.40.0_001` | 面向 Google Antigravity 2.x 的零依赖纯 Node.js 汉化套件，支持简/繁/英 0 秒热切、Swarm/Sidecar 深度汉化与一键还原 | `C:\EXE\antigravity2-cn` | 2026-12-15 |
+| 43 | [Gemini CLI](projects/gemini-cli.md) | `AI Agent` `CLI` `MCP` | [google-gemini/gemini-cli](https://github.com/google-gemini/gemini-cli) | `v0.74.0` | Google 官方开源 Gemini 终端智能体，本地挂载 `@modelcontextprotocol/server-filesystem` 安全读写电脑指定目录 | `C:\EXE\gemini-cli` | 2026-12-16 |
 
 ### QQ 机器人与情感语音
 - **[AstrBot](projects/astrbot.md)** — 多平台 Agent 机器人框架，已接入 dsh-phone-agent MCP。
@@ -74,6 +75,7 @@
 - **[dsh-boot-animation](projects/dsh-boot-animation.md)** — 免构建无版本门禁的 DSH 开机片头动画插件，支持钉住指定会话与替换自定义片源。
 
 ### AI Agent 与垂直 Skill
+- **[Gemini CLI (google-gemini/gemini-cli)](projects/gemini-cli.md)** — Google 官方开源 Gemini 命令行智能体，已本地部署于 `C:\EXE\gemini-cli` 并接入 `@modelcontextprotocol/server-filesystem` MCP（授权 `Documents` / `Desktop` / `Downloads` / `GOOGLE` 四个目录）。
 - **[狗头军师 (goutoujunshi)](projects/goutoujunshi.md)** — 涵盖情绪承接、事实/推测拆分、多对象比较与话术编排的关系决策 Skill；采用轻量路由 + 按需加载架构（20 篇知识库 + 23 篇实用指南），内置带同意门禁与来源准入校验的本地 SQLite 长期记忆脚本。
 - **[狗头军师 · Jev 自然回复 (goutoujunshi-jev)](projects/goutoujunshi-jev.md)** — 在完整保留狗头军师知识库与本地记忆能力的基础上，融合 Jev 式“起草前诊断—三档短句—独立 8 维排序—AI 味黑名单清理”自然回复流。
 - **[JevChat Windows (jev-chat-windows)](projects/jev-chat-windows.md)** — Windows PC 端聊天辅助悬浮窗（对应 `jev-chat-jarvis` 生态），通过窗口截图与离线 RapidOCR 读取对话，调用 Jev 判断意图风险并一键填入候选回复，发送永远手动。
