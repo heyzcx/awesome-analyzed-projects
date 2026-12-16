@@ -5,7 +5,9 @@
 - **开源协议**：MIT（Go 语言编写）
 - **收录版本**：`v0.1.6632`（2026-12-16，49.4k+ Stars）
 - **归档日期**：2026-12-16
-- **本地部署状态**：仅调研分析（未部署；官方提供 Windows 单文件 `magpie-windows-amd64.exe` / `magpie-cli-windows-amd64.exe`）
+- **本地安装包**：`C:\Users\ZHOU\Downloads\magpie-v0.1.6632-windows-amd64.exe`（已通过官方 `SHA256SUMS` 校验）
+- **本地部署路径**：`C:\EXE\magpie`（主程序 `magpie.exe`，已加入用户 `PATH`）
+- **桌面快捷方式**：`C:\Users\ZHOU\Desktop\Magpie.lnk`
 
 ## 核心定位
 
