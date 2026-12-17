@@ -51,6 +51,7 @@
 | 42 | [Antigravity 2.x 中文汉化包](projects/antigravity2-cn.md) | `汉化工具` `Antigravity` `Node.js` | [qqxpee/antigravity2-cn](https://github.com/qqxpee/antigravity2-cn) | `v2.40.0_001` | 面向 Google Antigravity 2.x 的零依赖纯 Node.js 汉化套件，支持简/繁/英 0 秒热切、Swarm/Sidecar 深度汉化与一键还原 | `C:\EXE\antigravity2-cn` | 2026-12-15 |
 | 43 | [Gemini CLI](projects/gemini-cli.md) | `AI Agent` `CLI` `MCP` | [google-gemini/gemini-cli](https://github.com/google-gemini/gemini-cli) | `v0.74.0` | Google 官方开源 Gemini 终端智能体，本地挂载 `@modelcontextprotocol/server-filesystem` 安全读写电脑指定目录 | `C:\EXE\gemini-cli` | 2026-12-16 |
 | 44 | [Magpie](projects/magpie.md) | `AI 网关` `多号切换` `Go` | [yetone/magpie](https://github.com/yetone/magpie) | `v0.1.6632` | Go 开源本地 AI 订阅聚合与多号切换网关，支持 100+ Agent 混用、5 种智能配额路由、缓存粘性、单号独立代理与本地隐私脱敏 | `C:\EXE\magpie` | 2026-12-16 |
+| 45 | [叠号 (multi-agent-account-manager)](projects/multi-agent-account-manager.md) | `AI 应用` `多账号隔离` `Tauri` | [ldjx7/multi-agent-account-manager](https://github.com/ldjx7/multi-agent-account-manager) | `v0.9.0` | 跨平台多账号独立隔离登录与 AI 协同客户端，支持群聊协作、内置大脑、MCP 桥接、sing-box 代理池与零知识实时同步 | `C:\EXE\AI应用\Diehao` | 2026-12-17 |
 
 ### QQ 机器人与情感语音
 - **[AstrBot](projects/astrbot.md)** — 多平台 Agent 机器人框架，已接入 dsh-phone-agent MCP。
@@ -76,6 +77,7 @@
 - **[dsh-boot-animation](projects/dsh-boot-animation.md)** — 免构建无版本门禁的 DSH 开机片头动画插件，支持钉住指定会话与替换自定义片源。
 
 ### AI Agent 与垂直 Skill
+- **[叠号 (multi-agent-account-manager)](projects/multi-agent-account-manager.md)** — 跨平台多账号独立隔离登录与 AI 协同桌面/移动端客户端（支持 Muse · Meta / Hark 独立隔离环境、群聊、内置大脑、MCP 桥接、`sing-box` 代理池与零知识实时同步），已升级至 `v0.9.0` 并部署于 `C:\EXE\AI应用\Diehao`。
 - **[Gemini CLI (google-gemini/gemini-cli)](projects/gemini-cli.md)** — Google 官方开源 Gemini 命令行智能体，已本地部署于 `C:\EXE\gemini-cli` 并接入 `@modelcontextprotocol/server-filesystem` MCP（授权 `Documents` / `Desktop` / `Downloads` / `GOOGLE` 四个目录）。
 - **[狗头军师 (goutoujunshi)](projects/goutoujunshi.md)** — 涵盖情绪承接、事实/推测拆分、多对象比较与话术编排的关系决策 Skill；采用轻量路由 + 按需加载架构（20 篇知识库 + 23 篇实用指南），内置带同意门禁与来源准入校验的本地 SQLite 长期记忆脚本。
 - **[狗头军师 · Jev 自然回复 (goutoujunshi-jev)](projects/goutoujunshi-jev.md)** — 在完整保留狗头军师知识库与本地记忆能力的基础上，融合 Jev 式“起草前诊断—三档短句—独立 8 维排序—AI 味黑名单清理”自然回复流。
